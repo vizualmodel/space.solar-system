@@ -1,0 +1,146 @@
+[
+  {
+    "id": "jwst",
+    "variant": "a",
+    "page": "https://science.nasa.gov/3d-resources/james-webb-space-telescope-a/",
+    "url": "https://assets.science.nasa.gov/content/dam/science/cds/3d/resources/model/james-webb-space-telescope-(a)/James%20Webb%20Space%20Telescope%20(A).glb",
+    "file": "C:/dev/spacecraft-authoring/originals/jwst-a.glb",
+    "sha256": "ea4a53f71f1e7477d8b90e30d1299b2cb33faea18acdcaf831dc9d3ebf1b7750",
+    "bytes": 4710016,
+    "acquired": "2026-12-18T11:24:27.710Z",
+    "credit": "NASA/Goddard Space Flight Center",
+    "terms": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "generator": {
+      "generator": "Khronos glTF Blender I/O v4.2.57",
+      "version": "2.0"
+    },
+    "meshes": 1600,
+    "materials": 46,
+    "textures": [],
+    "extensions": [
+      "KHR_draco_mesh_compression"
+    ],
+    "dimensions": [
+      28.362716674804688,
+      14.773370742797852,
+      12.032851219177246
+    ],
+    "triangles": 493785,
+    "uniqueTriangles": 493785,
+    "objects": 1600,
+    "primitives": 1657,
+    "uvMeshes": 1548,
+    "negativeScaleObjects": 98,
+    "estimatedDecodedAttributeBytes": 18612114,
+    "externalUris": [],
+    "authoringAudit": "C:/dev/spacecraft-authoring/audit/jwst-a-audit.json"
+  },
+  {
+    "id": "jwst",
+    "variant": "b",
+    "page": "https://science.nasa.gov/3d-resources/james-webb-space-telescope-b/",
+    "url": "https://assets.science.nasa.gov/content/dam/science/cds/3d/resources/model/james-webb-space-telescope-(b)/James%20Webb%20Space%20Telescope%20(B).glb",
+    "file": "C:/dev/spacecraft-authoring/originals/jwst-b.glb",
+    "sha256": "4958e61e5a564f2efcc32cd516b9d36ea0b9bc644f64dbcfe182ce8a422ae526",
+    "bytes": 1004248,
+    "acquired": "2026-12-18T11:24:28.708Z",
+    "credit": "NASA/Christopher R. Meaney",
+    "terms": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "generator": {
+      "generator": "Khronos glTF Blender I/O v4.2.57",
+      "version": "2.0"
+    },
+    "meshes": 1,
+    "materials": 36,
+    "textures": [],
+    "extensions": [
+      "KHR_draco_mesh_compression"
+    ],
+    "dimensions": [
+      12.87092399597168,
+      20.996150970458984,
+      11.256908416748047
+    ],
+    "triangles": 99239,
+    "uniqueTriangles": 99239,
+    "objects": 1,
+    "primitives": 36,
+    "uvMeshes": 1,
+    "negativeScaleObjects": 0,
+    "estimatedDecodedAttributeBytes": 10447302,
+    "externalUris": [],
+    "authoringAudit": "C:/dev/spacecraft-authoring/audit/jwst-b-audit.json"
+  },
+  {
+    "id": "roman",
+    "variant": "a",
+    "page": "https://science.nasa.gov/3d-resources/nancy-grace-roman-space-telescope-a/",
+    "url": "https://assets.science.nasa.gov/content/dam/science/cds/3d/resources/model/nancy-grace-roman-space-telescope-(a)/Nancy%20Grace%20Roman%20Space%20Telescope%20(A).glb",
+    "file": "C:/dev/spacecraft-authoring/originals/roman-a.glb",
+    "sha256": "f92b52b780eb0754a9ccefcec394194361fca59396b409e510beb7226326b471",
+    "bytes": 2672000,
+    "acquired": "2026-12-18T11:24:29.042Z",
+    "credit": "NASA/Christopher R. Meaney",
+    "terms": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "generator": {
+      "generator": "Khronos glTF Blender I/O v4.2.57",
+      "version": "2.0"
+    },
+    "meshes": 1,
+    "materials": 36,
+    "textures": [],
+    "extensions": [
+      "KHR_draco_mesh_compression"
+    ],
+    "dimensions": [
+      344.2981872558594,
+      207.02000427246094,
+      130.51608276367188
+    ],
+    "triangles": 301586,
+    "uniqueTriangles": 301586,
+    "objects": 1,
+    "primitives": 36,
+    "uvMeshes": 1,
+    "negativeScaleObjects": 0,
+    "estimatedDecodedAttributeBytes": 31611828,
+    "externalUris": [],
+    "authoringAudit": "C:/dev/spacecraft-authoring/audit/roman-a-audit.json"
+  },
+  {
+    "id": "roman",
+    "variant": "b",
+    "page": "https://science.nasa.gov/3d-resources/nancy-grace-roman-space-telescope-b/",
+    "url": "https://assets.science.nasa.gov/content/dam/science/cds/3d/resources/model/nancy-grace-roman-space-telescope-(b)/Nancy%20Grace%20Roman%20Space%20Telescope%20(B).glb?emrc=6b2517d522d80",
+    "file": "C:/dev/spacecraft-authoring/originals/roman-b.glb",
+    "sha256": "23b01c53522452bf67608f908240c2e2f909700d2998c04153d025a275e28b71",
+    "bytes": 342672,
+    "acquired": "2026-12-18T11:24:29.299Z",
+    "credit": "NASA/Christopher R. Meaney",
+    "terms": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "generator": {
+      "generator": "Khronos glTF Blender I/O v4.2.57",
+      "version": "2.0"
+    },
+    "meshes": 6,
+    "materials": 34,
+    "textures": [],
+    "extensions": [
+      "KHR_draco_mesh_compression"
+    ],
+    "dimensions": [
+      411.91943359375,
+      364.0831298828125,
+      131.22900390625
+    ],
+    "triangles": 37680,
+    "uniqueTriangles": 37680,
+    "objects": 6,
+    "primitives": 46,
+    "uvMeshes": 0,
+    "negativeScaleObjects": 0,
+    "estimatedDecodedAttributeBytes": 2937936,
+    "externalUris": [],
+    "authoringAudit": "C:/dev/spacecraft-authoring/audit/roman-b-audit.json"
+  }
+]

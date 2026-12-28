@@ -1,0 +1,218 @@
+[
+  {
+    "craft": "jwst",
+    "level": 1,
+    "transitionPixels": 500,
+    "direction": "front",
+    "silhouetteIoU": 0.9947402718301992,
+    "changedPixels": 113,
+    "changedFraction": 0.005259728169800782
+  },
+  {
+    "craft": "jwst",
+    "level": 1,
+    "transitionPixels": 500,
+    "direction": "rear",
+    "silhouetteIoU": 0.9945548471168614,
+    "changedPixels": 117,
+    "changedFraction": 0.005445152883138642
+  },
+  {
+    "craft": "jwst",
+    "level": 1,
+    "transitionPixels": 500,
+    "direction": "left",
+    "silhouetteIoU": 0.9916577540106952,
+    "changedPixels": 156,
+    "changedFraction": 0.008342245989304813
+  },
+  {
+    "craft": "jwst",
+    "level": 1,
+    "transitionPixels": 500,
+    "direction": "right",
+    "silhouetteIoU": 0.9913793103448276,
+    "changedPixels": 161,
+    "changedFraction": 0.008620689655172414
+  },
+  {
+    "craft": "jwst",
+    "level": 1,
+    "transitionPixels": 500,
+    "direction": "warm",
+    "silhouetteIoU": 0.9999165679387275,
+    "changedPixels": 5,
+    "changedFraction": 8.34320612725058e-05
+  },
+  {
+    "craft": "jwst",
+    "level": 1,
+    "transitionPixels": 500,
+    "direction": "cold",
+    "silhouetteIoU": 0.9999165679387275,
+    "changedPixels": 5,
+    "changedFraction": 8.34320612725058e-05
+  },
+  {
+    "craft": "jwst",
+    "level": 2,
+    "transitionPixels": 150,
+    "direction": "front",
+    "silhouetteIoU": 0.9534301452178268,
+    "changedPixels": 93,
+    "changedFraction": 0.04656985478217326
+  },
+  {
+    "craft": "jwst",
+    "level": 2,
+    "transitionPixels": 150,
+    "direction": "rear",
+    "silhouetteIoU": 0.9514757378689345,
+    "changedPixels": 97,
+    "changedFraction": 0.04852426213106553
+  },
+  {
+    "craft": "jwst",
+    "level": 2,
+    "transitionPixels": 150,
+    "direction": "left",
+    "silhouetteIoU": 0.9337243401759531,
+    "changedPixels": 113,
+    "changedFraction": 0.06627565982404691
+  },
+  {
+    "craft": "jwst",
+    "level": 2,
+    "transitionPixels": 150,
+    "direction": "right",
+    "silhouetteIoU": 0.93502658003544,
+    "changedPixels": 110,
+    "changedFraction": 0.06497341996455995
+  },
+  {
+    "craft": "jwst",
+    "level": 2,
+    "transitionPixels": 150,
+    "direction": "warm",
+    "silhouetteIoU": 0.9996292863762744,
+    "changedPixels": 2,
+    "changedFraction": 0.0003707136237256719
+  },
+  {
+    "craft": "jwst",
+    "level": 2,
+    "transitionPixels": 150,
+    "direction": "cold",
+    "silhouetteIoU": 0.9996292863762744,
+    "changedPixels": 2,
+    "changedFraction": 0.0003707136237256719
+  },
+  {
+    "craft": "roman",
+    "level": 1,
+    "transitionPixels": 500,
+    "direction": "front",
+    "silhouetteIoU": 0.9957316159952074,
+    "changedPixels": 57,
+    "changedFraction": 0.004268384004792572
+  },
+  {
+    "craft": "roman",
+    "level": 1,
+    "transitionPixels": 500,
+    "direction": "rear",
+    "silhouetteIoU": 0.9961792028768355,
+    "changedPixels": 51,
+    "changedFraction": 0.003820797123164519
+  },
+  {
+    "craft": "roman",
+    "level": 1,
+    "transitionPixels": 500,
+    "direction": "left",
+    "silhouetteIoU": 0.993266093147434,
+    "changedPixels": 227,
+    "changedFraction": 0.006733906852566004
+  },
+  {
+    "craft": "roman",
+    "level": 1,
+    "transitionPixels": 500,
+    "direction": "right",
+    "silhouetteIoU": 0.9929372663066057,
+    "changedPixels": 238,
+    "changedFraction": 0.007062733693394266
+  },
+  {
+    "craft": "roman",
+    "level": 1,
+    "transitionPixels": 500,
+    "direction": "warm",
+    "silhouetteIoU": 0.9990497976420905,
+    "changedPixels": 54,
+    "changedFraction": 0.0009502023579095548
+  },
+  {
+    "craft": "roman",
+    "level": 1,
+    "transitionPixels": 500,
+    "direction": "cold",
+    "silhouetteIoU": 0.9990849259141942,
+    "changedPixels": 52,
+    "changedFraction": 0.0009150740858057931
+  },
+  {
+    "craft": "roman",
+    "level": 2,
+    "transitionPixels": 150,
+    "direction": "front",
+    "silhouetteIoU": 0.9966527196652719,
+    "changedPixels": 4,
+    "changedFraction": 0.0033472803347280333
+  },
+  {
+    "craft": "roman",
+    "level": 2,
+    "transitionPixels": 150,
+    "direction": "rear",
+    "silhouetteIoU": 0.9974916387959866,
+    "changedPixels": 3,
+    "changedFraction": 0.002508361204013378
+  },
+  {
+    "craft": "roman",
+    "level": 2,
+    "transitionPixels": 150,
+    "direction": "left",
+    "silhouetteIoU": 0.961864406779661,
+    "changedPixels": 117,
+    "changedFraction": 0.038135593220338986
+  },
+  {
+    "craft": "roman",
+    "level": 2,
+    "transitionPixels": 150,
+    "direction": "right",
+    "silhouetteIoU": 0.9637846655791191,
+    "changedPixels": 111,
+    "changedFraction": 0.036215334420880915
+  },
+  {
+    "craft": "roman",
+    "level": 2,
+    "transitionPixels": 150,
+    "direction": "warm",
+    "silhouetteIoU": 0.9992101105845181,
+    "changedPixels": 4,
+    "changedFraction": 0.0007898894154818325
+  },
+  {
+    "craft": "roman",
+    "level": 2,
+    "transitionPixels": 150,
+    "direction": "cold",
+    "silhouetteIoU": 0.9992101105845181,
+    "changedPixels": 4,
+    "changedFraction": 0.0007898894154818325
+  }
+]

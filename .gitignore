@@ -13,3 +13,12 @@ workspace/validation/
 
 # Disposable local shader/preview validation
 .validation/
+
+# Local configuration and disposable verification output
+/.vercel/
+/coverage/
+/test-results/
+/playwright-report/
+/build/
+__pycache__/
+*.pyc

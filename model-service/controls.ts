@@ -3,6 +3,7 @@ import { focusPatch } from '../src/lib/focus';
 import { changeTracking } from '../src/lib/presentation';
 import { exploreSatellite,issCloseUp } from '../src/lib/satellite-demo';
 import { satelliteAvailable } from '../src/lib/satellites';
+import {isDeepSpaceId,deepSpaceAvailable} from '../src/lib/spacecraft/positions';
 import {populationById,populationMatches} from '../src/lib/population';
 import { spainEclipseState,OVIEDO } from '../src/lib/eclipse-camera';
 import { nextClosestApproach } from '../src/lib/closest-approach';
@@ -29,7 +30,7 @@ export function applyControl(input:SimulationState,method:string,p:any,context:{
  }
  case 'camera':{
   const v=selected();
-  if(q.focus!==undefined){if(['iss','hubble'].includes(q.focus)&&!satelliteAvailable(s.time,q.focus))throw new Error('Satellite data unavailable at this date.');patch(focusPatch(v,q.focus,q.preset==='portrait'?'portrait':'system'));}
+  if(q.focus!==undefined){if(['iss','hubble'].includes(q.focus)&&!satelliteAvailable(s.time,q.focus)||isDeepSpaceId(q.focus)&&!deepSpaceAvailable(q.focus,s.time))throw new Error('Spacecraft has not launched at this date.');patch(focusPatch(v,q.focus,q.preset==='portrait'?'portrait':'system'));}
   else if(q.preset==='system'||q.preset==='portrait')patch(focusPatch(v,v.satelliteFocus??v.focus,q.preset));
   if(q.mode!==undefined)patch({cameraMode:q.mode,manualCamera:undefined});
   if(q.mode==='surface'||q.mode==='alignment')patch({focus:'earth',satelliteFocus:null,follow:true,size:1,moonScale:1,...(q.mode==='surface'?{observer:q.observer??v.observer??OVIEDO}:{})});
@@ -38,7 +39,7 @@ export function applyControl(input:SimulationState,method:string,p:any,context:{
   if(q.preset==='top'||q.preset==='inclined'){const d=Math.hypot(...v.camera);patch({camera:q.preset==='top'?[0,d,0.000001]:[0,d*0.55,d*0.85],target:[0,0,0]});}
   if(q.camera!==undefined)patch({camera:q.camera});if(q.target!==undefined)patch({target:q.target});break;
  }
- case 'scene':patch(q);break;
+ case 'scene':patch({...q,...(q.observatoryVisibility?{observatoryVisibility:{...selected().observatoryVisibility,...q.observatoryVisibility}}:{})});break;
  case 'satellites':
   if(q.populationGroups!==undefined)patch({populationGroups:q.populationGroups,populationSelection:null});
   if(q.populationSelection!==undefined){

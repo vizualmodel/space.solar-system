@@ -1,0 +1,74 @@
+[
+  {
+    "craft": "jwst",
+    "level": 0,
+    "errors": 0,
+    "warnings": 0,
+    "infos": 43,
+    "triangles": 400111,
+    "bytes": 27207908,
+    "codes": [
+      "UNUSED_OBJECT"
+    ]
+  },
+  {
+    "craft": "jwst",
+    "level": 1,
+    "errors": 0,
+    "warnings": 0,
+    "infos": 43,
+    "triangles": 66725,
+    "bytes": 6052708,
+    "codes": [
+      "UNUSED_OBJECT"
+    ]
+  },
+  {
+    "craft": "jwst",
+    "level": 2,
+    "errors": 0,
+    "warnings": 0,
+    "infos": 37,
+    "triangles": 7064,
+    "bytes": 973956,
+    "codes": [
+      "UNUSED_OBJECT"
+    ]
+  },
+  {
+    "craft": "roman",
+    "level": 0,
+    "errors": 0,
+    "warnings": 0,
+    "infos": 35,
+    "triangles": 163409,
+    "bytes": 21588316,
+    "codes": [
+      "UNUSED_OBJECT"
+    ]
+  },
+  {
+    "craft": "roman",
+    "level": 1,
+    "errors": 0,
+    "warnings": 0,
+    "infos": 35,
+    "triangles": 25170,
+    "bytes": 3591812,
+    "codes": [
+      "UNUSED_OBJECT"
+    ]
+  },
+  {
+    "craft": "roman",
+    "level": 2,
+    "errors": 0,
+    "warnings": 0,
+    "infos": 33,
+    "triangles": 15147,
+    "bytes": 2237468,
+    "codes": [
+      "UNUSED_OBJECT"
+    ]
+  }
+]

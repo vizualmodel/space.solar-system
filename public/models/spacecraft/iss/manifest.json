@@ -1,0 +1,101 @@
+{
+  "id": "iss",
+  "revision": "existing-1",
+  "units": "metres",
+  "pivot": "Existing model bounding-box centre; not a measured centre of mass",
+  "axes": {
+    "note": "Existing ISS frame: truss X, thickness Y, modules Z; no telescope boresight"
+  },
+  "bounds": {
+    "min": [
+      -54.5,
+      -7.321274280548096,
+      -35.82768630981445
+    ],
+    "max": [
+      54.5,
+      7.321274280548096,
+      35.82768630981445
+    ],
+    "dimensions": [
+      109,
+      14.642548561096191,
+      71.6553726196289
+    ],
+    "sphere": {
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "radius": 65.63135046153995
+    }
+  },
+  "anchors": {
+    "optical_axis": [
+      0,
+      0,
+      0
+    ],
+    "sun_reference": [
+      0,
+      1,
+      0
+    ],
+    "bus": [
+      0,
+      0,
+      0
+    ],
+    "detail_a": [
+      0,
+      -3,
+      10
+    ],
+    "detail_b": [
+      33,
+      0,
+      20
+    ]
+  },
+  "sunNormal": [
+    0,
+    1,
+    0
+  ],
+  "lods": [
+    {
+      "level": 0,
+      "path": "/models/iss.glb",
+      "bytes": 476992,
+      "sha256": "2ba4427413b0dd89a33d2acaf962dea8a96a3b1d8dceda05cc7aad547ffd3d16",
+      "triangles": 172200,
+      "meshes": 18
+    },
+    {
+      "level": 1,
+      "path": "/models/iss.glb",
+      "bytes": 476992,
+      "sha256": "2ba4427413b0dd89a33d2acaf962dea8a96a3b1d8dceda05cc7aad547ffd3d16",
+      "triangles": 172200,
+      "meshes": 18
+    },
+    {
+      "level": 2,
+      "path": "/models/iss.glb",
+      "bytes": 476992,
+      "sha256": "2ba4427413b0dd89a33d2acaf962dea8a96a3b1d8dceda05cc7aad547ffd3d16",
+      "triangles": 172200,
+      "meshes": 18
+    }
+  ],
+  "representation": "One existing detailed asset shared at all mesh distances; no new reduced LODs",
+  "normalization": "src/lib/satellite-model.ts + preview-only Hubble rotation",
+  "sourceReferences": [
+    "https://science.nasa.gov/3d-resources/international-space-station-iss-b/"
+  ],
+  "approximations": [
+    "Existing illustrative spacecraft configuration and materials; no historical assembly or pointing claim",
+    "Synthetic local Sun direction; ISS array articulation is not simulated"
+  ]
+}

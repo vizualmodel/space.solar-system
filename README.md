@@ -4,13 +4,20 @@ Browser-based Solar System model built with Svelte 5, TypeScript and Three.js. I
 
 ## Run
 
-The local development checkout is organized at `C:/dev/blu/space/solar-system`. Shared connection and runtime-free development packages are installed from npm. No Bridge checkout or bundled Companion source is needed; see [the model service boundary](model-service/README.md).
+The title bar, dockable/floating Model UI and persistent Agent pane use the versioned
+`@vizualmodel/vizuallab-shell` package. Solar supplies Display, Camera, Charts and
+Session tabs, the visualization, original timelines, sources and model actions.
+The shell’s Guide opens Discover (Apollo 11, ISS close-up, the northern Spain eclipse and personal saved setups) and Theory. Experiments run locally without an agent; the former Session scenario picker has been removed. See [Guide experiments](docs/scenarios.md).
+Theme inputs live in `src/shell/project.ts`. Scientific and mission components stay
+model-owned. See [migration](docs/vizuallab-shell-migration.md).
+
+The local development checkout is organized at `C:/dev/blu/space/solar-system`. This review branch retains exact shell and Bridge client archives in `review-dependencies/`; their lock, archive and installed-source integrity is checked at build time. The runtime-free development package is installed from npm. No sibling checkout or bundled Companion source is needed; see [the model service boundary](model-service/README.md).
 
 Requires Node.js 22.12+ (developed with Node 24) and Git LFS for the bundled 8K star map. To clone:
 
 ```sh
 git lfs install
-git clone https://github.com/vizualmodel/solar-system.git
+git clone https://github.com/vizualmodel/space.solar-system.git solar-system
 cd solar-system
 git lfs pull
 ```
@@ -37,7 +44,7 @@ For existing MCP controls, run `npm run application` and open http://127.0.0.1:5
 
 The application is hosted in the `solar-system` Vercel project under the `vizualmodel-projects` team. Its public address is https://solar-system-ashen-one.vercel.app. Use this address for the catalogue's live application link. Each blueprint can use its own Vercel project address without additional DNS setup.
 
-The repository includes `vercel.json` for a Vite deployment using `npm ci`, `npm run build`, and the `dist` output directory. Connect `vizualmodel/solar-system` to its own Vercel project, with `main` as the production branch. Git-connected branches and pull requests can use preview deployments.
+The repository includes `vercel.json` for a Vite deployment using `npm ci`, `npm run build`, and the `dist` output directory. Connect `vizualmodel/space.solar-system` to its own Vercel project, with `main` as the production branch. Git-connected branches and pull requests can use preview deployments.
 
 **Git LFS** was documented as enabled in the existing Vercel project; the live account setting was not independently checked in Phase 1. Enable it for deployments: `public/textures/sky/starmap_2020_8k.exr` must contain the actual star map, not an LFS pointer. Enable this setting when creating another deployment project for this repository.
 
@@ -104,13 +111,15 @@ Earth now has adaptive close-range geometry, sharper surface imagery, animated c
 
 Use the **ISS close-up — travel alongside the station** scenario to prepare a true-size camera about 300 m away that follows the station. Setup pauses at exactly real-time speed; press Play. Close-range views automatically load bundled NASA models; distant views retain the procedural silhouettes. Model credits, refresh steps and an optional Blender workflow are in [Satellite models](docs/satellite-models.md).
 
-Open **View settings / Display / Satellites** and select Hubble or the International Space Station. Each camera icon follows its satellite for a close-up; use Scenarios for scene setup. The shared slider sets both satellites' magnification in the selected view, independently of body scale. Existing unequal values show “Mixed” until adjusted. Moon orbit spread never changes satellite distances. Every object has an information dialog with imagery, facts and reference links; see [Object information](docs/object-information.md). Mesh attitude is illustrative, not pointing telemetry.
+Open **Model UI / Display / Observatories** for Hubble, ISS, Webb and Roman. Each checkbox shows or hides its spacecraft, marker, label and path in the selected view; choices are saved with the session. The camera icon enables a nearby true-size tracking view, the information icon shows a picture and reference links, and the cube icon opens the independent model inspector. Satellites retains population layers and search. Older saved visibility and magnification settings remain valid. Moon orbit spread never changes spacecraft distances. Webb and Roman move with Earth around the Sun near L2; the tracking camera keeps its spacecraft centred, so use a Sun-centred view to see their yearly travel. See [Object information](docs/object-information.md) and [observatory scene validation](validation/spacecraft/observatories-scene.md).
 
 The snapshots in `src/data/hubble.json` and `src/data/iss.json` come from [CelesTrak GP data](https://celestrak.org/NORAD/documentation/gp-data-formats.php), NORAD 20580 and 25544, and are propagated with [satellite.js / SGP4](https://github.com/shashwatak/satellite-js). Satellites are visible from Hubble deployment on 25 April 1990 and the first ISS module launch on 20 November 1998. SGP4 is used within three days of each snapshot; outside that window a two-body orbit anchored at the boundary preserves continuous motion without extrapolating atmospheric drag for decades. These historical and future positions are illustrative. TEME positions are converted through GMST and our IAU Earth orientation, omitting polar motion and nutation. Current orbital elements do not supply accurate historical or multi-year future satellite trajectories.
 
 Run `npm run satellite-data` to refresh both bundled snapshots, then build and activate a candidate through the companion. The browser runs from the snapshots without polling an external service. Hubble's procedural mesh uses [NASA spacecraft dimensions](https://science.nasa.gov/mission/hubble/observatory/design/) and [solar-array dimensions](https://science.nasa.gov/mission/hubble/observatory/design/electrical-power/). The ISS silhouette includes a truss, module cluster, radiators and eight large solar-array wings, approximately [109 by 73 metres](https://www.nasa.gov/international-space-station/space-station-facts-and-figures/).
 
 ## Additional current features
+
+Open **Model UI → Display → Observatories**, immediately below **Satellites**, for the four spacecraft actions. The model icon opens the inspector with orbit/zoom, front/rear/detail presets, lighting and two independent cameras; **Back to model** or **Esc** returns to the existing session. Camera icons visit spacecraft in the solar scene. Webb and Roman use illustrative outward transfers and moving paths near Sun–Earth L2, with no prelaunch spacecraft and Sun-avoiding telescope attitudes. Meshes load on approach and distant objects use markers. See [scene delivery and limitations](validation/spacecraft/observatories-scene.md).
 
 Earth surface/alignment observers, telescope controls, illustrative local landscape and geometric lunar umbra/penumbra views are implemented. See [local landscape](docs/local-landscape.md). Cached satellite population filters and object cards are documented in [satellite populations](docs/satellite-populations.md).
 
@@ -124,9 +133,4 @@ Static hosting serves the browser app; the installed desktop Bridge supplies age
 
 ## Future work
 
-Numerical N-body dynamics, quantified ephemeris validation, new blueprint distribution, ChatGPT integration and generic composition remain future work. Phase 1 does not implement them.
-
-
-## Shared capture release ? 22 December 2026
-
-The shared VizualLab shell owns the workspace frame, Agent presentation and compact capture workflow. The model supplies its renderer/provider and composes shared capture tools into its existing Bridge and development clients. Live movies follow the selected view camera; snapshots keep acquisition state. Model Guide and session previews store personal captures in this browser. Exact retained packages are checked against installed source before each build. See [production qualification](validation/capture-20261222/ACCEPTANCE.md) and [release scope](docs/capture-rollout.md).
+Numerical N-body dynamics, quantified ephemeris validation, new blueprint distribution, ChatGPT integration and generic scientific composition remain future work. The reusable application frame does not introduce a scientific composition framework.

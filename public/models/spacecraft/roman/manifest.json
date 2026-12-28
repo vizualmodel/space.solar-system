@@ -1,0 +1,135 @@
+{
+  "id": "roman",
+  "revision": "1.0.1",
+  "units": "metres",
+  "axes": {
+    "boresight": "+Z",
+    "projectedSun": "+Y",
+    "right": "+X = +Y cross +Z"
+  },
+  "pivot": "Visual bus pivot; not a measured centre of mass",
+  "bounds": {
+    "min": [
+      -2.2140002250671387,
+      -1.6649999618530273,
+      -2.0
+    ],
+    "max": [
+      2.2140002250671387,
+      3.8314056396484375,
+      10.700080871582031
+    ],
+    "dimensions": [
+      4.428000450134277,
+      5.496405601501465,
+      12.700080871582031
+    ],
+    "sphere": {
+      "center": [
+        0.0,
+        1.083202838897705,
+        4.350040435791016
+      ],
+      "radius": 6.865173057401699
+    }
+  },
+  "anchors": {
+    "optical_axis": [
+      0.0,
+      0.0,
+      6.800000190734863
+    ],
+    "sun_reference": [
+      0.0,
+      1.0,
+      -0.0
+    ],
+    "aperture": [
+      0.0,
+      0.0,
+      6.800000190734863
+    ],
+    "bus": [
+      0.0,
+      0.0,
+      -0.0
+    ],
+    "detail_a": [
+      0.0,
+      0.0,
+      6.800000190734863
+    ],
+    "detail_b": [
+      1.4500000476837158,
+      1.7799999713897705,
+      1.2000000476837158
+    ]
+  },
+  "sunNormal": [
+    0,
+    1,
+    0
+  ],
+  "lods": [
+    {
+      "level": 0,
+      "path": "/models/spacecraft/roman/roman-lod0.glb",
+      "bytes": 21588316,
+      "sha256": "895e1289a43f377c05d1306b5a2817b1515c3386c856d57637e491cf0173aecb",
+      "triangles": 163409,
+      "meshes": 26
+    },
+    {
+      "level": 1,
+      "path": "/models/spacecraft/roman/roman-lod1.glb",
+      "bytes": 3591812,
+      "sha256": "1a429cb69b21c59b2fa8b14d0e15003853cc03b9be38b13db0978c22a27d205f",
+      "triangles": 25170,
+      "meshes": 26
+    },
+    {
+      "level": 2,
+      "path": "/models/spacecraft/roman/roman-lod2.glb",
+      "bytes": 2237468,
+      "sha256": "cc18957f5c74e82b03d88fbb7fac521f581c2a29ccfcd1f2093377fa1cfd65ea",
+      "triangles": 15147,
+      "meshes": 24
+    }
+  ],
+  "textures": [
+    {
+      "name": "foil-normal",
+      "width": 512,
+      "height": 512,
+      "colorSpace": "Non-Color"
+    },
+    {
+      "name": "solar-cells",
+      "width": 1024,
+      "height": 1024,
+      "colorSpace": "sRGB"
+    }
+  ],
+  "source": "NASA roman A; assembly corrections in tools/spacecraft/produce.py",
+  "approximations": [
+    "Illustrative deployed static configuration; no flight attitude or mission trajectory",
+    "Foil normals and panel cell patterns are authored approximations; no engineering tolerances implied",
+    "Exterior barrel diameter, aperture-cover contour, aft hardware and attachment details are inferred from public imagery; retained old-source aft geometry is not final engineering CAD."
+  ],
+  "sourceReferences": [
+    "https://science.nasa.gov/3d-resources/nancy-grace-roman-space-telescope-a/",
+    "https://svs.gsfc.nasa.gov/14971/",
+    "https://svs.gsfc.nasa.gov/14970/",
+    "https://svs.gsfc.nasa.gov/20416/",
+    "https://science.nasa.gov/mission/roman-space-telescope/frequently-asked-questions/"
+  ],
+  "sunFacingReference": "Roman SASS photovoltaic front normal",
+  "calibration": {
+    "reference": "Deployed axial envelope including antenna overhang; SASS panel span",
+    "metres": [
+      12.7,
+      4.4
+    ],
+    "note": "Exterior barrel diameter is independently inferred as 3.30 m; primary optical diameter is 2.4 m. No exterior scaling from mirror diameter."
+  }
+}

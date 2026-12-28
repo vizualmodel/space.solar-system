@@ -22,6 +22,8 @@
  import {focus} from './lib/focus';
  import {createSolarRecording} from './shell/recording';
  import ModelGuide from './guide/ModelGuide.svelte';
+ import ObservatoriesDialog from './components/ObservatoriesDialog.svelte';
+ import type {CraftId} from './lib/spacecraft/lod';
  const panes=new SolarWorkspace();
  let data=$state.raw<Ephemeris|null>(null),error=$state('');let fileInput:HTMLInputElement;
  const capture=createSolarRecording(()=>data);
@@ -29,6 +31,7 @@
  let shell=$state<{setAbout(open:boolean):void}>();
  let guide:ModelGuide;
  let guideOpen=$state(false);
+ let observatory=$state<CraftId|null>(null);
  const tabs=$derived<readonly ShellTab[]>([
   {id:'scene',label:'Display',disabled:!!$simulationState.mission},
   {id:'camera',label:'Camera',disabled:!!$simulationState.mission},
@@ -65,7 +68,7 @@
      {#if tab==='camera'}<div class="camera-shortcuts"><label>Active view<select aria-label="Active view" value={$simulationState.active} onchange={event=>simulationState.update(state=>({...state,active:event.currentTarget.value}))}>{#each $simulationState.views as view,index}<option value={view.id}>View {index+1}</option>{/each}</select></label>
       <div class="button-row"><button onclick={()=>focus($simulationState.active,'sun')}>Solar system</button><button onclick={()=>focus($simulationState.active,'earth')}>Earth &amp; Moon</button><button onclick={()=>focus($simulationState.active,'saturn')}>Saturn</button></div>
      </div>{/if}
-     <Settings positions={physicalPositions} section={tab}/>
+     <Settings positions={physicalPositions} section={tab} onInspectObservatory={id=>observatory=id}/>
     {/if}
    {:else if tab==='charts'}{#if !$simulationState.mission&&data}<Charts {data}/>{/if}
    {:else if tab==='session'}<SessionPanel onexport={exportSession} onimport={()=>fileInput.click()}/>{/if}
@@ -74,6 +77,7 @@
   {#snippet aboutDetails()}<div class="solar-content"><Sources/></div>{/snippet}
  </VizualLabShell>
  <ModelGuide bind:this={guide} {panes} {agent} recording={capture.recording} onVisibilityChange={open=>guideOpen=open}/>
+ {#if observatory}<ObservatoriesDialog craft={observatory} onclose={()=>observatory=null}/>{/if}
 </ThemeProvider>
 <input hidden type="file" accept="application/json,.json" bind:this={fileInput} onchange={importSession}/>
 {#if import.meta.env.MODE === 'model-development'}{#await import('../model-service/Connection.svelte') then module}<module.default recording={capture.recording}/>{/await}{/if}

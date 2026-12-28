@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-18T13:33:55.907Z",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+  "devicePixelRatio": 1.5,
+  "assetRevisions": {
+    "jwst": {
+      "revision": "1.0.0",
+      "lods": [
+        {
+          "level": 0,
+          "sha256": "654802cf88ad4e11437f9b7b38ea93256f2839adc09c809204bee996db0d454d"
+        },
+        {
+          "level": 1,
+          "sha256": "e63999a70fb6e4cbbaa829297c2070722ffa8883143201ee2228b87f8485afe2"
+        },
+        {
+          "level": 2,
+          "sha256": "f0bc64e03aa786f974d737d52b6dce53a287ea1087871aea40b096c5d29c4df6"
+        }
+      ]
+    },
+    "roman": {
+      "revision": "1.0.1",
+      "lods": [
+        {
+          "level": 0,
+          "sha256": "895e1289a43f377c05d1306b5a2817b1515c3386c856d57637e491cf0173aecb"
+        },
+        {
+          "level": 1,
+          "sha256": "1a429cb69b21c59b2fa8b14d0e15003853cc03b9be38b13db0978c22a27d205f"
+        },
+        {
+          "level": 2,
+          "sha256": "cc18957f5c74e82b03d88fbb7fac521f581c2a29ccfcd1f2093377fa1cfd65ea"
+        }
+      ]
+    },
+    "hubble": {
+      "revision": "existing-1",
+      "lods": [
+        {
+          "level": 0,
+          "sha256": "e5ba4de15c7d359ac8fa1ab7e286aff42dec09c0fadae3db99252587f39fa384"
+        },
+        {
+          "level": 1,
+          "sha256": "e5ba4de15c7d359ac8fa1ab7e286aff42dec09c0fadae3db99252587f39fa384"
+        },
+        {
+          "level": 2,
+          "sha256": "e5ba4de15c7d359ac8fa1ab7e286aff42dec09c0fadae3db99252587f39fa384"
+        }
+      ]
+    },
+    "iss": {
+      "revision": "existing-1",
+      "lods": [
+        {
+          "level": 0,
+          "sha256": "2ba4427413b0dd89a33d2acaf962dea8a96a3b1d8dceda05cc7aad547ffd3d16"
+        },
+        {
+          "level": 1,
+          "sha256": "2ba4427413b0dd89a33d2acaf962dea8a96a3b1d8dceda05cc7aad547ffd3d16"
+        },
+        {
+          "level": 2,
+          "sha256": "2ba4427413b0dd89a33d2acaf962dea8a96a3b1d8dceda05cc7aad547ffd3d16"
+        }
+      ]
+    }
+  },
+  "renderer": {
+    "antialias": true,
+    "logarithmicDepthBuffer": true,
+    "output": "sRGB",
+    "toneMapping": "None",
+    "exposure": 1,
+    "shadows": "preview-only PCFSoft 2048",
+    "studio": true
+  },
+  "syntheticOriginAu": [
+    0,
+    0,
+    0
+  ],
+  "views": [
+    {
+      "view": 0,
+      "size": [
+        2290,
+        1129
+      ],
+      "pixelRatio": 1.5,
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3070 (0x00002484) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "camera": "PerspectiveCamera",
+      "position": [
+        20.276257223372344,
+        -18.637026988008888,
+        25.623904874354686
+      ],
+      "target": [
+        -0.0000054836273193359375,
+        -4.443643093109131,
+        -0.735236644744873
+      ],
+      "craft": "jwst",
+      "currentLevel": 0,
+      "requestedLevel": 0,
+      "projectedPixels": 1009.4989303404534,
+      "triangles": 400111,
+      "loadedBytes": 27207908,
+      "pending": false,
+      "failures": [],
+      "textureBytesEstimate": 6990506.666666666,
+      "memory": {
+        "geometries": 82,
+        "textures": 6
+      },
+      "drawCalls": 37,
+      "renderedTriangles": 400111,
+      "medianFrameMs": 16.69999999999709,
+      "p95FrameMs": 16.89999999999418,
+      "firstVisibleMs": 85.40000003576279,
+      "fullDetailMs": 85.40000003576279
+    }
+  ],
+  "pool": {
+    "entries": 3,
+    "references": 2,
+    "bytes": 49273216
+  },
+  "errors": [],
+  "measurements": [],
+  "requests": [
+    "http://localhost:5173/@vite/client",
+    "http://localhost:5173/src/dev/spacecraft-entry.ts?t=1797600704262",
+    "http://localhost:5173/src/dev/spacecraft-inspector.ts?t=1797600704262",
+    "http://localhost:5173/node_modules/vite/dist/client/env.mjs",
+    "http://localhost:5173/node_modules/.vite/deps/three.js?v=55fe55c1",
+    "http://localhost:5173/node_modules/.vite/deps/three_addons_controls_OrbitControls__js.js?v=55fe55c1",
+    "http://localhost:5173/node_modules/.vite/deps/three_addons_environments_RoomEnvironment__js.js?v=55fe55c1",
+    "http://localhost:5173/src/dev/spacecraft-inspector.css",
+    "http://localhost:5173/src/lib/spacecraft/loader.ts?t=1797600704262",
+    "http://localhost:5173/src/dev/existing-observatories.ts?t=1797600704262",
+    "http://localhost:5173/node_modules/.vite/deps/chunk-IT3TP6RZ.js?v=55fe55c1",
+    "http://localhost:5173/node_modules/.vite/deps/chunk-PZ5AY32C.js?v=55fe55c1",
+    "http://localhost:5173/node_modules/.vite/deps/three_addons_loaders_GLTFLoader__js.js?v=55fe55c1",
+    "http://localhost:5173/node_modules/.vite/deps/chunk-KF3ZM4MI.js?v=55fe55c1",
+    "http://localhost:5173/src/lib/spacecraft/lod.ts",
+    "http://localhost:5173/node_modules/.vite/deps/three_addons_loaders_DRACOLoader__js.js?v=55fe55c1",
+    "http://localhost:5173/src/lib/satellite-model.ts",
+    "http://localhost:5173/node_modules/.vite/deps/three_addons_utils_BufferGeometryUtils__js.js?v=55fe55c1",
+    "http://localhost:5173/src/lib/iss-mesh.ts",
+    "http://localhost:5173/src/lib/hubble-mesh.ts",
+    "http://localhost:5173/src/lib/iss-materials.ts",
+    "http://localhost:5173/models/spacecraft/jwst/manifest.json",
+    "http://localhost:5173/models/spacecraft/roman/manifest.json",
+    "http://localhost:5173/models/spacecraft/hubble/manifest.json",
+    "http://localhost:5173/models/spacecraft/iss/manifest.json",
+    "http://localhost:5173/models/iss.glb",
+    "http://localhost:5173/models/draco/draco_decoder.js",
+    "http://localhost:5173/models/spacecraft/roman/roman-lod0.glb",
+    "http://localhost:5173/models/spacecraft/jwst/jwst-lod0.glb"
+  ],
+  "textureMemoryEstimateFormat": "RGBA8 including mipmaps, excluding preview environment/shadows; see per-view textureBytesEstimate"
+}

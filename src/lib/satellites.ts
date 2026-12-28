@@ -5,6 +5,7 @@ import { AU,type SatelliteId } from './catalog';
 import { DAY,eccentricAnomaly,type Vec3 } from './ephemeris';
 import { bodyOrientation } from './rotation';
 import type { ViewConfig } from './simulation-state';
+import {withDeepSpacePositions} from './spacecraft/positions';
 
 export const hubbleEpoch=Date.parse(data.elements.EPOCH+'Z');
 // This is a conservative visualization window, not a positional-error guarantee.
@@ -73,7 +74,7 @@ export function withSatellitePositions(positions:Record<string,Vec3>,time:number
   const relative=satelliteRelativePosition(id,time);
   if(relative){if(result===positions)result={...positions};result[id]=relative.map((v,i)=>v+positions.earth[i]) as Vec3;}
  }
- return result;
+ return withDeepSpacePositions(result,time);
 }
 
 /** One revolution of the selected propagation model, centred at the satellite.

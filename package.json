@@ -38,5 +38,9 @@
     "vite": "^7.0.0",
     "ws": "^8.22.0",
     "zod": "^4.6.5"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vizualmodel/space.solar-system.git"
   }
 }

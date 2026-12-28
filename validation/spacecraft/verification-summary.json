@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-18T12:39:18.901Z",
+  "branch": "codex/telescope-assets",
+  "check": {
+    "errors": 0,
+    "warnings": 0
+  },
+  "tests": {
+    "pass": 189,
+    "fail": 0
+  },
+  "productionBuild": {
+    "pass": true,
+    "warnings": [
+      "Existing large Rollup chunks",
+      "Third-party Zod pure-annotation notices"
+    ],
+    "previewExcluded": true
+  },
+  "validator": {
+    "files": 6,
+    "errors": 0,
+    "warnings": 0
+  },
+  "runtime": {
+    "externalRequests": 0,
+    "externalBlock": "Preview Content Security Policy restricted to self; no operating-system firewall change",
+    "coldCache": "Private Chrome profile, separate 127.0.0.1 origin for first Webb GLB",
+    "webbFirstVisibleMs": 91.2,
+    "webbFullDetailMs": 91.2,
+    "romanFirstVisibleMs": 105.6,
+    "romanFullDetailMs": 105.6,
+    "frameMedianMs": 16.7,
+    "frameP95Ms": 16.9,
+    "firstVisibleMetricScope": "Time from craft selection after manifests/environment setup, to first rendered mesh. Includes local fetch, parsing and upload; excludes whole navigation.",
+    "cycles": 10
+  },
+  "normalLiveSession": "Reload blocked by automatic approval review to protect live scientific state; companion activation tools unavailable. Source entry remains unchanged by this milestone; no acknowledgement-based restoration claimed.",
+  "limitations": [
+    "Webb inherited enclosure/mast height remains an unresolved flight-reference discrepancy; recommend revision before scientific acceptance",
+    "Roman exterior barrel/cover and fine hardware are reference-based approximations, not measured engineering CAD",
+    "Roman far LOD exceeds initial 8k target to preserve silhouette"
+  ],
+  "reexport": "Five GLBs byte-identical; Webb LOD0 has five tangent float differences <=0.000100017, all other compared data identical",
+  "videos": {
+    "durationSeconds": 23.95,
+    "seekable": true,
+    "transcoded": false,
+    "frameReview": "Five samples per craft; no continuous frame-by-frame shimmer analysis claimed"
+  },
+  "romanRevision": "1.0.1",
+  "romanCellRepair": {
+    "script": "tools/spacecraft/roman_primary_cell.py",
+    "browserEvidence": "browser/roman-structure-detail.png",
+    "regression": "FrontSide ray tests against actual exports, all three LODs",
+    "frameMedianMs": 16.7,
+    "frameP95Ms": 16.9,
+    "triangles": 163409,
+    "drawCalls": 26
+  },
+  "catalog": {
+    "entries": [
+      "jwst",
+      "roman",
+      "hubble",
+      "iss"
+    ],
+    "newModels": "Existing bundled Hubble and ISS GLBs reused unchanged; no new reduced LOD assets",
+    "tests": 189,
+    "checkErrors": 0,
+    "checkWarnings": 0,
+    "productionBuild": true,
+    "externalRequests": 0,
+    "cycles": 10,
+    "maxCyclePoolEntries": 1,
+    "embeddedTextureDecoding": "Preview CSP now allows local blob fetches; all four model captures refreshed. Prior orbit benchmarks predate this correction."
+  }
+}
