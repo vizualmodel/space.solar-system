@@ -139,7 +139,9 @@
                 "oberon",
                 "triton",
                 "hubble",
-                "iss"
+                "iss",
+                "jwst",
+                "roman"
               ]
             },
             "preset": {
@@ -297,6 +299,19 @@
                   "triton"
                 ]
               }
+            },
+            "observatoryVisibility": {
+              "description": "Per-view Webb/Roman visibility. Hubble/ISS use satellites.visible.",
+              "type": "object",
+              "properties": {
+                "jwst": {
+                  "type": "boolean"
+                },
+                "roman": {
+                  "type": "boolean"
+                }
+              },
+              "additionalProperties": false
             }
           },
           "additionalProperties": false

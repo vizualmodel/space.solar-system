@@ -19,6 +19,12 @@
 
 ## Feature development
 
+Use `@vizualmodel/vizuallab-shell` for the title bar, Model UI pane and Agent pane.
+Supply visualization, controls and model actions through its documented interface.
+Keep shared pane/Agent presentation changes in that package and verify its packed
+consumer and model interaction checks. This initial migration uses owner-approved
+retained exact packages in `review-dependencies/` instead of registry publication.
+
 1. Inspect source and confirm the feature is absent. Agree observable behavior when not already specified.
 2. Preserve existing work. Use a named personal branch or isolated checkout, never main/master. Do not reset Git, remove edits, push, deploy, or publish.
 3. Implement in this checkout with normal permitted tools. Do not start another app server or coordinating agent.

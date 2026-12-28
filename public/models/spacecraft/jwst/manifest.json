@@ -1,0 +1,140 @@
+{
+  "id": "jwst",
+  "revision": "1.0.0",
+  "units": "metres",
+  "axes": {
+    "boresight": "+Z",
+    "projectedSun": "+Y",
+    "right": "+X = +Y cross +Z"
+  },
+  "pivot": "Visual bus pivot; not a measured centre of mass",
+  "bounds": {
+    "min": [
+      -7.386690616607666,
+      -10.445917129516602,
+      -11.600000381469727
+    ],
+    "max": [
+      7.386679649353027,
+      1.5586307048797607,
+      10.12952709197998
+    ],
+    "dimensions": [
+      14.773370742797852,
+      12.004548072814941,
+      21.72952651977539
+    ],
+    "sphere": {
+      "center": [
+        -0.0000054836273193359375,
+        -4.443643093109131,
+        -0.735236644744873
+      ],
+      "radius": 13.391761473387563
+    }
+  },
+  "anchors": {
+    "optical_axis": [
+      0,
+      -5.474999904632568,
+      1.100000023841858
+    ],
+    "sun_reference": [
+      0,
+      1,
+      0
+    ],
+    "primary": [
+      0,
+      -5.474999904632568,
+      1.100000023841858
+    ],
+    "shield": [
+      0,
+      -1.899999976158142,
+      0
+    ],
+    "bus": [
+      0,
+      0,
+      0
+    ],
+    "detail_a": [
+      2.299999952316284,
+      -5.5,
+      1.2000000476837158
+    ],
+    "detail_b": [
+      6.699999809265137,
+      -1.7999999523162842,
+      0
+    ]
+  },
+  "sunNormal": [
+    0,
+    1,
+    0
+  ],
+  "lods": [
+    {
+      "level": 0,
+      "path": "/models/spacecraft/jwst/jwst-lod0.glb",
+      "bytes": 27207908,
+      "sha256": "654802cf88ad4e11437f9b7b38ea93256f2839adc09c809204bee996db0d454d",
+      "triangles": 400111,
+      "meshes": 37
+    },
+    {
+      "level": 1,
+      "path": "/models/spacecraft/jwst/jwst-lod1.glb",
+      "bytes": 6052708,
+      "sha256": "e63999a70fb6e4cbbaa829297c2070722ffa8883143201ee2228b87f8485afe2",
+      "triangles": 66725,
+      "meshes": 37
+    },
+    {
+      "level": 2,
+      "path": "/models/spacecraft/jwst/jwst-lod2.glb",
+      "bytes": 973956,
+      "sha256": "f0bc64e03aa786f974d737d52b6dce53a287ea1087871aea40b096c5d29c4df6",
+      "triangles": 7064,
+      "meshes": 33
+    }
+  ],
+  "textures": [
+    {
+      "name": "foil-normal",
+      "width": 512,
+      "height": 512,
+      "colorSpace": "Non-Color"
+    },
+    {
+      "name": "solar-cells",
+      "width": 1024,
+      "height": 1024,
+      "colorSpace": "sRGB"
+    }
+  ],
+  "source": "NASA jwst A; assembly corrections in tools/spacecraft/produce.py",
+  "approximations": [
+    "Illustrative deployed static configuration; no flight attitude or mission trajectory",
+    "Foil normals and panel cell patterns are authored approximations; no engineering tolerances implied",
+    "Inherited NASA A rear enclosure and mast retain an unresolved overall-height discrepancy; 12.0045 m Sun-normal full bound is not validated as the flown envelope."
+  ],
+  "sourceReferences": [
+    "https://science.nasa.gov/3d-resources/james-webb-space-telescope-a/",
+    "https://science.nasa.gov/mission/webb/fact-sheet/",
+    "https://science.nasa.gov/mission/webb/webbs-sunshield/",
+    "https://science.nasa.gov/svs/james-webb-space-telescope-sunshield-deployment-beauty-shots/",
+    "https://svs.gsfc.nasa.gov/13546/"
+  ],
+  "sunFacingReference": "Webb warm membrane/bus normal",
+  "calibration": {
+    "reference": "Sunshield membrane endpoints",
+    "metres": [
+      21.197,
+      14.162
+    ],
+    "note": "Overall bounds include booms, antennas and trim hardware; nominal primary aperture is approximately 6.5 m, with a 6.1 by 6.6 m segmented outline."
+  }
+}

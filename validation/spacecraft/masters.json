@@ -1,0 +1,14 @@
+[
+  {
+    "craft": "jwst",
+    "file": "C:/dev/spacecraft-authoring/masters/jwst-master.blend",
+    "bytes": 11530303,
+    "sha256": "7786cb7b5588586af6f04ce51e3346a65135e2ad790349d026286f06f28f0371"
+  },
+  {
+    "craft": "roman",
+    "file": "C:/dev/spacecraft-authoring/masters/roman-master.blend",
+    "bytes": 4422690,
+    "sha256": "15861c0590822c5103b19c4ebc10c465c93f994a725317c7c60471b4787da72e"
+  }
+]

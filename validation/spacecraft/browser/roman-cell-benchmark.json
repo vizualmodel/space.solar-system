@@ -1,0 +1,174 @@
+{
+  "date": "2026-12-18T13:10:07.946Z",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+  "devicePixelRatio": 1.5,
+  "assetRevisions": {
+    "jwst": {
+      "revision": "1.0.0",
+      "lods": [
+        {
+          "level": 0,
+          "sha256": "654802cf88ad4e11437f9b7b38ea93256f2839adc09c809204bee996db0d454d"
+        },
+        {
+          "level": 1,
+          "sha256": "e63999a70fb6e4cbbaa829297c2070722ffa8883143201ee2228b87f8485afe2"
+        },
+        {
+          "level": 2,
+          "sha256": "f0bc64e03aa786f974d737d52b6dce53a287ea1087871aea40b096c5d29c4df6"
+        }
+      ]
+    },
+    "roman": {
+      "revision": "1.0.1",
+      "lods": [
+        {
+          "level": 0,
+          "sha256": "895e1289a43f377c05d1306b5a2817b1515c3386c856d57637e491cf0173aecb"
+        },
+        {
+          "level": 1,
+          "sha256": "1a429cb69b21c59b2fa8b14d0e15003853cc03b9be38b13db0978c22a27d205f"
+        },
+        {
+          "level": 2,
+          "sha256": "cc18957f5c74e82b03d88fbb7fac521f581c2a29ccfcd1f2093377fa1cfd65ea"
+        }
+      ]
+    }
+  },
+  "renderer": {
+    "antialias": true,
+    "logarithmicDepthBuffer": true,
+    "output": "sRGB",
+    "toneMapping": "None",
+    "exposure": 1,
+    "shadows": "preview-only PCFSoft 2048",
+    "studio": true
+  },
+  "syntheticOriginAu": [
+    0,
+    0,
+    0
+  ],
+  "views": [
+    {
+      "view": 0,
+      "size": [
+        2290,
+        1129
+      ],
+      "pixelRatio": 1.5,
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3070 (0x00002484) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "camera": "PerspectiveCamera",
+      "position": [
+        -6.560159717428861,
+        -6.192915161132493,
+        20.08549382644135
+      ],
+      "target": [
+        0,
+        1.083202838897705,
+        4.350040435791016
+      ],
+      "craft": "roman",
+      "currentLevel": 0,
+      "requestedLevel": 0,
+      "projectedPixels": 1009.4989303404416,
+      "triangles": 163409,
+      "loadedBytes": 21588316,
+      "pending": false,
+      "failures": [],
+      "memory": {
+        "geometries": 51,
+        "textures": 2
+      },
+      "drawCalls": 26,
+      "renderedTriangles": 163409,
+      "medianFrameMs": 16.69999999999709,
+      "p95FrameMs": 16.89999999999418,
+      "firstVisibleMs": 114.69999998807907,
+      "fullDetailMs": 114.69999998807907
+    }
+  ],
+  "pool": {
+    "entries": 2,
+    "references": 1,
+    "bytes": 23825784
+  },
+  "errors": [],
+  "measurements": [
+    {
+      "craft": "roman",
+      "warmupSeconds": 5,
+      "orbitSeconds": 30,
+      "samples": 1801,
+      "medianFrameMs": 16.69999999999709,
+      "p95FrameMs": 16.89999999999418,
+      "medianRenderSubmissionMs": 0.40000003576278687,
+      "maxDrawCalls": 26,
+      "maxRenderedTriangles": 163409,
+      "diagnostics": {
+        "view": 0,
+        "size": [
+          1280,
+          720
+        ],
+        "pixelRatio": 1.5,
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3070 (0x00002484) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "camera": "PerspectiveCamera",
+        "position": [
+          -6.062660139178315,
+          -6.192915161132459,
+          20.28378892647333
+        ],
+        "target": [
+          0,
+          1.083202838897705,
+          4.350040435791016
+        ],
+        "craft": "roman",
+        "currentLevel": 0,
+        "requestedLevel": 0,
+        "projectedPixels": 643.7902832994876,
+        "triangles": 163409,
+        "loadedBytes": 21588316,
+        "pending": false,
+        "failures": [],
+        "memory": {
+          "geometries": 51,
+          "textures": 2
+        },
+        "drawCalls": 26,
+        "renderedTriangles": 163409,
+        "medianFrameMs": 16.69999999999709,
+        "p95FrameMs": 16.89999999999418,
+        "firstVisibleMs": 114.69999998807907,
+        "fullDetailMs": 114.69999998807907
+      }
+    }
+  ],
+  "requests": [
+    "http://localhost:5173/@vite/client",
+    "http://localhost:5173/src/dev/spacecraft-entry.ts?t=1797599171334",
+    "http://localhost:5173/node_modules/vite/dist/client/env.mjs",
+    "http://localhost:5173/src/dev/spacecraft-inspector.ts?t=1797599171334",
+    "http://localhost:5173/node_modules/.vite/deps/three.js?v=2fb93757",
+    "http://localhost:5173/node_modules/.vite/deps/three_addons_controls_OrbitControls__js.js?v=defe7824",
+    "http://localhost:5173/node_modules/.vite/deps/three_addons_environments_RoomEnvironment__js.js?v=89015148",
+    "http://localhost:5173/src/lib/spacecraft/loader.ts",
+    "http://localhost:5173/src/dev/spacecraft-inspector.css",
+    "http://localhost:5173/node_modules/.vite/deps/chunk-IT3TP6RZ.js?v=81af29da",
+    "http://localhost:5173/node_modules/.vite/deps/chunk-PZ5AY32C.js?v=81af29da",
+    "http://localhost:5173/node_modules/.vite/deps/three_addons_loaders_GLTFLoader__js.js?v=b54adfb7",
+    "http://localhost:5173/src/lib/spacecraft/lod.ts",
+    "http://localhost:5173/node_modules/.vite/deps/chunk-KF3ZM4MI.js?v=81af29da",
+    "http://localhost:5173/models/spacecraft/jwst/manifest.json",
+    "http://localhost:5173/models/spacecraft/roman/manifest.json",
+    "http://localhost:5173/models/spacecraft/roman/roman-lod0.glb",
+    "http://localhost:5173/models/spacecraft/roman/roman-lod1.glb",
+    "http://localhost:5173/models/spacecraft/roman/roman-lod2.glb"
+  ],
+  "textureBytesEstimatePerCraft": 6990506.666666666
+}

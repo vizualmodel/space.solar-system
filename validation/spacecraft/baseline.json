@@ -1,0 +1,79 @@
+{
+  "branchBefore": "codex/solar-system-guide",
+  "branch": "codex/telescope-assets",
+  "revision": "ff88760991aa75fadc7393bdf55874fae4778eaf",
+  "date": "2026-12-18",
+  "node": "24.18.0",
+  "npm": "12.0.2",
+  "three": "0.180.0",
+  "baselineCheck": {
+    "errors": 0,
+    "warnings": 0
+  },
+  "baselineTests": {
+    "pass": 176,
+    "fail": 0
+  },
+  "initialDirtyPaths": [
+    "AGENTS.md",
+    "README.md",
+    "docs/mission-scenarios.md",
+    "docs/scenarios.md",
+    "package-lock.json",
+    "package.json",
+    "scenarios/apollo-11.md",
+    "src/App.svelte",
+    "src/components/AgentAccess.svelte (deleted)",
+    "src/components/Charts.svelte",
+    "src/components/ScenarioPicker.svelte (deleted)",
+    "src/components/Settings.svelte",
+    "src/lib/earth-visual.ts",
+    "src/lib/renderer.ts",
+    "src/lib/sky.ts",
+    "src/lib/store.ts",
+    "src/main.ts",
+    "src/model-integration/bridge-client.ts",
+    "src/style.css",
+    "tests/standard-connection.test.ts",
+    "tsconfig.json",
+    "vite.config.ts"
+  ],
+  "initialUntrackedPaths": [
+    "docs/Solar_System_Telescope_Assets_Codex_Specification.md",
+    "docs/guide-validation.md",
+    "docs/recording.md",
+    "docs/vizuallab-shell-migration.md",
+    "review-dependencies/",
+    "scripts/capture-guide-setups.ts",
+    "scripts/shell-dependencies.mjs",
+    "src/guide/",
+    "src/lib/clock-update.ts",
+    "src/shell/",
+    "tests/guide.test.ts",
+    "tests/shell-dependencies.test.ts"
+  ],
+  "liveBaseline": {
+    "origin": "http://localhost:5173/",
+    "view": "Earth tracking, true body/orbit scale",
+    "observedUTC": "2026-12-09T17:32 (minute precision from UI)",
+    "playback": "running at 1 min/sec",
+    "companion": "No solar_companion tools exposed; no service on 5180; configured historical solar_system MCP path is stale. No server started or API changed."
+  },
+  "renderer": {
+    "source": "src/lib/renderer.ts",
+    "output": "sRGB",
+    "antialias": true,
+    "logarithmicDepthBuffer": true,
+    "toneMapping": "NoToneMapping (default)",
+    "exposure": 1,
+    "shadowMap": "disabled in normal renderer",
+    "lighting": "ambient .25; point Sun intensity 3",
+    "perView": "Each SolarRenderer owns scene/camera/control/resize/disposal",
+    "assetUrls": "Origin-root local URLs, lazy GLTFLoader; existing ISS/Hubble use local Draco",
+    "bodyTrace": "catalog displayBodies -> renderer loop -> EarthVisual/SatelliteModel/ordinary planet mesh -> scene -> per-view render camera",
+    "units": "ephemeris: AU/day, J2000 ecliptic; render-units: double-precision floating origin then AU->metres",
+    "existingSatellites": "Display controls include ISS/Hubble artificial satellites and separate natural ephemerides; neither changed"
+  },
+  "lfs": "Only public/textures/sky/starmap_2020_8k.exr is LFS-tracked",
+  "preservation": "No reset, push, deployment, package changes or edits to shared shell/Bridge. Existing local changes preserved."
+}

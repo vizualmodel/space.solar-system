@@ -1,0 +1,46 @@
+{
+  "scope": "Isolated asset-only Git commit/clone roundtrip with project attributes; no commit or reset in shared dirty checkout.",
+  "branch": "codex/telescope-binary-verification",
+  "commit": "7bdb85af5710bc65ea3a2443dd3117ec55d539d9",
+  "checkout": "C:/dev/spacecraft-authoring/git-binary-verification/checkout-roman-cell",
+  "status": "",
+  "romanRevision": "1.0.1",
+  "results": [
+    {
+      "craft": "jwst",
+      "level": 0,
+      "bytes": 27207908,
+      "sha256": "654802cf88ad4e11437f9b7b38ea93256f2839adc09c809204bee996db0d454d"
+    },
+    {
+      "craft": "jwst",
+      "level": 1,
+      "bytes": 6052708,
+      "sha256": "e63999a70fb6e4cbbaa829297c2070722ffa8883143201ee2228b87f8485afe2"
+    },
+    {
+      "craft": "jwst",
+      "level": 2,
+      "bytes": 973956,
+      "sha256": "f0bc64e03aa786f974d737d52b6dce53a287ea1087871aea40b096c5d29c4df6"
+    },
+    {
+      "craft": "roman",
+      "level": 0,
+      "bytes": 21588316,
+      "sha256": "895e1289a43f377c05d1306b5a2817b1515c3386c856d57637e491cf0173aecb"
+    },
+    {
+      "craft": "roman",
+      "level": 1,
+      "bytes": 3591812,
+      "sha256": "1a429cb69b21c59b2fa8b14d0e15003853cc03b9be38b13db0978c22a27d205f"
+    },
+    {
+      "craft": "roman",
+      "level": 2,
+      "bytes": 2237468,
+      "sha256": "cc18957f5c74e82b03d88fbb7fac521f581c2a29ccfcd1f2093377fa1cfd65ea"
+    }
+  ]
+}

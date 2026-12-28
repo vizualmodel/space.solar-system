@@ -7,6 +7,9 @@
  import { SolarRenderer } from '../lib/renderer';
  import { focus } from '../lib/focus';
  import { satelliteAccuracy } from '../lib/satellites';
+ import {inspectionVisible} from '../lib/spacecraft/inspection-ui';
+ import {isDeepSpaceId} from '../lib/spacecraft/positions';
+ import {registerViewRenderer} from '../lib/view-renderers';
  import PopulationCard from './PopulationCard.svelte';
  import {population,populationMatches,populationIllustrative} from '../lib/population';
  import type { Ephemeris,Vec3 } from '../lib/ephemeris';
@@ -16,10 +19,10 @@
  const focusId=$derived(view.satelliteFocus??view.focus);
  const illustrativePopulation=$derived((view.populationGroups?.length??0)>0&&population.some(row=>populationMatches(row,view.populationGroups??[])&&populationIllustrative(row,$simulationState.time)));
  onMount(()=>{const capture=()=>renderer?.captureCamera();window.addEventListener('solar:save-cameras',capture);return ()=>window.removeEventListener('solar:save-cameras',capture);});
- onMount(()=>{try{renderer=new SolarRenderer(host,view,data,(camera,target,patch)=>updateView(id,{camera,target,...patch}),body=>focus(id,body),message=>status.set(message));renderer.draw($simulationState.time,positions);renderedViews.add(id);}catch(e){failedViews.add(id);error='3D rendering could not start. This browser needs WebGL 2 support.';console.error(e);}return ()=>{renderedViews.delete(id);failedViews.delete(id);renderer?.dispose();};});
+ onMount(()=>{let release=()=>{};try{renderer=new SolarRenderer(host,view,data,(camera,target,patch)=>updateView(id,{camera,target,...patch}),body=>focus(id,body),message=>status.set(message));renderer.draw($simulationState.time,positions);release=registerViewRenderer(id,renderer);renderedViews.add(id);}catch(e){failedViews.add(id);error='3D rendering could not start. This browser needs WebGL 2 support.';console.error(e);}return ()=>{release();renderedViews.delete(id);failedViews.delete(id);renderer?.dispose();};});
  $effect(()=>{const v=view;if(renderer)renderer.configure(v);});
  // OrbitControls damping continues while the shared simulation is paused.
- onMount(()=>{let frame:number;const draw=()=>{renderer?.draw($simulationState.time,positions);frame=requestAnimationFrame(draw);};frame=requestAnimationFrame(draw);return ()=>cancelAnimationFrame(frame);});
+ onMount(()=>{let frame:number;const draw=()=>{if(!$inspectionVisible)renderer?.draw($simulationState.time,positions);frame=requestAnimationFrame(draw);};frame=requestAnimationFrame(draw);return ()=>cancelAnimationFrame(frame);});
 </script>
 <section class:active={$simulationState.active===id} class="viewport" onpointerdown={()=>simulationState.update(s=>({...s,active:id}))} aria-label={`${byId[focusId].name} view`}>
  <div class="viewport-toolbar"><span class="view-index">{String($simulationState.views.findIndex(v=>v.id===id)+1).padStart(2,'0')}</span><span>{byId[focusId].name==='Sun'?'Solar system':byId[focusId].name}</span><span class="view-mode">{view.follow?'TRACKING':'FIXED'}</span><div class="spacer"></div><button title="Reset camera" aria-label="Reset camera" onclick={()=>focus(id,focusId)}><Crosshair size={15}/></button><button title="Split side by side" aria-label="Split side by side" onclick={()=>split(id,'row')}><Columns2 size={15}/></button><button title="Split above and below" aria-label="Split above and below" onclick={()=>split(id,'column')}><Rows2 size={15}/></button><button title="Close view" aria-label="Close view" disabled={$simulationState.views.length===1} onclick={()=>close(id)}><X size={15}/></button></div>
@@ -27,7 +30,8 @@
  <PopulationCard {view}/>
  {#if illustrativePopulation}<div class="population-notice">Satellite population: illustrative orbits · cached epochs differ from this date by more than 3 days.</div>{/if}
  {#if error}<div class="render-error">{error}</div>{/if}
- {#if view.satelliteFocus&&!positions[view.satelliteFocus]}<div class="satellite-notice">{byId[view.satelliteFocus].name} is not yet in orbit at this date.</div>
+ {#if (view.satelliteFocus||isDeepSpaceId(focusId))&&!positions[focusId]}<div class="satellite-notice">{byId[focusId].name} has not launched at this date.</div>
+ {:else if isDeepSpaceId(focusId)}<div class="satellite-notice">Illustrative trajectory near Sun–Earth L2 · Sun-avoiding pointing · deployed configuration</div>
  {:else if view.satelliteFocus&&satelliteAccuracy($simulationState.time,view.satelliteFocus)==='illustrative'}<div class="satellite-notice">Illustrative orbit · historical position and spacecraft configuration are not reconstructed.</div>{/if}
  <div class="view-caption"><span class="live-dot"></span> {view.size===1?'True body scale':`Bodies enlarged ×${view.size}`}<span>·</span>{view.moonScale===1?'True orbital distances':`Moon distances ×${view.moonScale}`}</div>
  <div class="axis-key"><span>Y</span><i></i><b>X</b><small>J2000 ECLIPTIC</small></div>

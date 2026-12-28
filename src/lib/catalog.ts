@@ -1,4 +1,4 @@
-export interface Body { id: string; name: string; parent: string | null; radius: number; color: string; texture?: string; kind?:'satellite'; }
+export interface Body { id: string; name: string; parent: string | null; radius: number; color: string; texture?: string; kind?:'satellite'|'observatory'; }
 export const bodies: Body[] = [
  {id:'sun',name:'Sun',parent:null,radius:695700,color:'#ffd18a',texture:'sun'},
  {id:'mercury',name:'Mercury',parent:'sun',radius:2439.7,color:'#ada79e',texture:'mercury'},
@@ -24,6 +24,8 @@ export const bodies: Body[] = [
 ];
 export type SatelliteId='hubble'|'iss';
 export const satellites:Body[]=[{id:'hubble',name:'Hubble Space Telescope',parent:'earth',radius:0.011,color:'#bad8f5',kind:'satellite'},{id:'iss',name:'International Space Station',parent:'earth',radius:0.066,color:'#e7c38a',kind:'satellite'}];
-export const displayBodies=[...bodies,...satellites];
+export type DeepSpaceId='jwst'|'roman';
+export const deepSpaceObservatories:Body[]=[{id:'jwst',name:'James Webb Space Telescope',parent:'sun',radius:0.0134,color:'#e6c576',kind:'observatory'},{id:'roman',name:'Nancy Grace Roman Space Telescope',parent:'sun',radius:0.0069,color:'#c7d7ed',kind:'observatory'}];
+export const displayBodies=[...bodies,...satellites,...deepSpaceObservatories];
 export const byId = Object.fromEntries(displayBodies.map(b => [b.id,b]));
 export const AU = 149597870.7;

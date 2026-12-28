@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-18T12:10:09.385Z",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+  "devicePixelRatio": 1.5,
+  "renderer": {
+    "antialias": true,
+    "logarithmicDepthBuffer": true,
+    "output": "sRGB",
+    "toneMapping": "None",
+    "exposure": 1,
+    "shadows": "preview-only PCFSoft 2048",
+    "studio": true
+  },
+  "syntheticOriginAu": [
+    0,
+    0,
+    0
+  ],
+  "views": [
+    {
+      "view": 0,
+      "size": [
+        2290,
+        1129
+      ],
+      "pixelRatio": 1.5,
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3070 (0x00002484) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "camera": "PerspectiveCamera",
+      "position": [
+        -12.796783282027347,
+        -18.637026988008916,
+        29.959610625856783
+      ],
+      "target": [
+        -0.0000054836273193359375,
+        -4.443643093109131,
+        -0.735236644744873
+      ],
+      "craft": "jwst",
+      "currentLevel": 0,
+      "requestedLevel": 0,
+      "projectedPixels": 1009.4989303404523,
+      "triangles": 400111,
+      "loadedBytes": 27207908,
+      "pending": false,
+      "failures": [],
+      "memory": {
+        "geometries": 38,
+        "textures": 2
+      },
+      "drawCalls": 37,
+      "renderedTriangles": 400111,
+      "medianFrameMs": 16.699999999982538,
+      "p95FrameMs": 16.89999999999418,
+      "firstVisibleMs": 55.90000002384187,
+      "fullDetailMs": 55.90000002384187
+    }
+  ],
+  "pool": {
+    "entries": 1,
+    "references": 1,
+    "bytes": 27207908
+  },
+  "errors": [],
+  "measurements": [
+    {
+      "craft": "jwst",
+      "warmupSeconds": 5,
+      "orbitSeconds": 30,
+      "samples": 1801,
+      "medianFrameMs": 16.69999999999709,
+      "p95FrameMs": 16.900000000001455,
+      "medianRenderSubmissionMs": 0.5,
+      "maxDrawCalls": 37,
+      "maxRenderedTriangles": 400111,
+      "diagnostics": {
+        "view": 0,
+        "size": [
+          1280,
+          720
+        ],
+        "pixelRatio": 1.5,
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3070 (0x00002484) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "camera": "PerspectiveCamera",
+        "position": [
+          -11.826320392113914,
+          -18.637026988008916,
+          30.346421076047523
+        ],
+        "target": [
+          -0.0000054836273193359375,
+          -4.443643093109131,
+          -0.735236644744873
+        ],
+        "craft": "jwst",
+        "currentLevel": 0,
+        "requestedLevel": 0,
+        "projectedPixels": 643.7902832994912,
+        "triangles": 400111,
+        "loadedBytes": 27207908,
+        "pending": false,
+        "failures": [],
+        "memory": {
+          "geometries": 38,
+          "textures": 2
+        },
+        "drawCalls": 37,
+        "renderedTriangles": 400111,
+        "medianFrameMs": 16.69999999999709,
+        "p95FrameMs": 16.900000000001455,
+        "firstVisibleMs": 55.90000002384187,
+        "fullDetailMs": 55.90000002384187
+      }
+    }
+  ],
+  "requests": [
+    "http://localhost:5173/@vite/client",
+    "http://localhost:5173/src/dev/spacecraft-entry.ts?t=1797595406898",
+    "http://localhost:5173/src/dev/spacecraft-inspector.ts?t=1797595406898",
+    "http://localhost:5173/node_modules/vite/dist/client/env.mjs",
+    "http://localhost:5173/node_modules/.vite/deps/three.js?v=2fb93757",
+    "http://localhost:5173/node_modules/.vite/deps/three_addons_controls_OrbitControls__js.js?v=defe7824",
+    "http://localhost:5173/node_modules/.vite/deps/three_addons_environments_RoomEnvironment__js.js?v=89015148",
+    "http://localhost:5173/src/lib/spacecraft/loader.ts",
+    "http://localhost:5173/src/dev/spacecraft-inspector.css",
+    "http://localhost:5173/node_modules/.vite/deps/chunk-IT3TP6RZ.js?v=81af29da",
+    "http://localhost:5173/node_modules/.vite/deps/chunk-PZ5AY32C.js?v=81af29da",
+    "http://localhost:5173/node_modules/.vite/deps/three_addons_loaders_GLTFLoader__js.js?v=b54adfb7",
+    "http://localhost:5173/src/lib/spacecraft/lod.ts",
+    "http://localhost:5173/node_modules/.vite/deps/chunk-KF3ZM4MI.js?v=81af29da",
+    "http://localhost:5173/models/spacecraft/jwst/manifest.json",
+    "http://localhost:5173/models/spacecraft/roman/manifest.json",
+    "http://localhost:5173/models/spacecraft/jwst/jwst-lod0.glb"
+  ],
+  "textureBytesEstimatePerCraft": 6990506.666666666
+}

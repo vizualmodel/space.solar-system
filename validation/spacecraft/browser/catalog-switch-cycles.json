@@ -1,0 +1,366 @@
+{
+  "date": "2026-12-18T13:37:12.974Z",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+  "devicePixelRatio": 1.5,
+  "assetRevisions": {
+    "jwst": {
+      "revision": "1.0.0",
+      "lods": [
+        {
+          "level": 0,
+          "sha256": "654802cf88ad4e11437f9b7b38ea93256f2839adc09c809204bee996db0d454d"
+        },
+        {
+          "level": 1,
+          "sha256": "e63999a70fb6e4cbbaa829297c2070722ffa8883143201ee2228b87f8485afe2"
+        },
+        {
+          "level": 2,
+          "sha256": "f0bc64e03aa786f974d737d52b6dce53a287ea1087871aea40b096c5d29c4df6"
+        }
+      ]
+    },
+    "roman": {
+      "revision": "1.0.1",
+      "lods": [
+        {
+          "level": 0,
+          "sha256": "895e1289a43f377c05d1306b5a2817b1515c3386c856d57637e491cf0173aecb"
+        },
+        {
+          "level": 1,
+          "sha256": "1a429cb69b21c59b2fa8b14d0e15003853cc03b9be38b13db0978c22a27d205f"
+        },
+        {
+          "level": 2,
+          "sha256": "cc18957f5c74e82b03d88fbb7fac521f581c2a29ccfcd1f2093377fa1cfd65ea"
+        }
+      ]
+    },
+    "hubble": {
+      "revision": "existing-1",
+      "lods": [
+        {
+          "level": 0,
+          "sha256": "e5ba4de15c7d359ac8fa1ab7e286aff42dec09c0fadae3db99252587f39fa384"
+        },
+        {
+          "level": 1,
+          "sha256": "e5ba4de15c7d359ac8fa1ab7e286aff42dec09c0fadae3db99252587f39fa384"
+        },
+        {
+          "level": 2,
+          "sha256": "e5ba4de15c7d359ac8fa1ab7e286aff42dec09c0fadae3db99252587f39fa384"
+        }
+      ]
+    },
+    "iss": {
+      "revision": "existing-1",
+      "lods": [
+        {
+          "level": 0,
+          "sha256": "2ba4427413b0dd89a33d2acaf962dea8a96a3b1d8dceda05cc7aad547ffd3d16"
+        },
+        {
+          "level": 1,
+          "sha256": "2ba4427413b0dd89a33d2acaf962dea8a96a3b1d8dceda05cc7aad547ffd3d16"
+        },
+        {
+          "level": 2,
+          "sha256": "2ba4427413b0dd89a33d2acaf962dea8a96a3b1d8dceda05cc7aad547ffd3d16"
+        }
+      ]
+    }
+  },
+  "renderer": {
+    "antialias": true,
+    "logarithmicDepthBuffer": true,
+    "output": "sRGB",
+    "toneMapping": "None",
+    "exposure": 1,
+    "shadows": "preview-only PCFSoft 2048",
+    "studio": true
+  },
+  "syntheticOriginAu": [
+    0,
+    0,
+    0
+  ],
+  "views": [
+    {
+      "view": 0,
+      "size": [
+        2290,
+        1129
+      ],
+      "pixelRatio": 1.5,
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3070 (0x00002484) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "camera": "PerspectiveCamera",
+      "position": [
+        10.394454285757305,
+        -6.192915161132408,
+        17.86283100727551
+      ],
+      "target": [
+        0,
+        1.083202838897705,
+        4.350040435791016
+      ],
+      "craft": "roman",
+      "currentLevel": 0,
+      "requestedLevel": 0,
+      "projectedPixels": 1009.4989303404534,
+      "triangles": 163409,
+      "loadedBytes": 21588316,
+      "pending": false,
+      "failures": [],
+      "textureBytesEstimate": 6990506.666666666,
+      "memory": {
+        "geometries": 27,
+        "textures": 4
+      },
+      "drawCalls": 26,
+      "renderedTriangles": 163409,
+      "medianFrameMs": 16.69999999999709,
+      "p95FrameMs": 16.89999999999418,
+      "firstVisibleMs": 49.00000001191802,
+      "fullDetailMs": 49.00000001191802
+    }
+  ],
+  "pool": {
+    "entries": 1,
+    "references": 1,
+    "bytes": 21588316
+  },
+  "errors": [],
+  "measurements": [
+    {
+      "switchCycles": [
+        {
+          "cycle": 0,
+          "pool": {
+            "entries": 1,
+            "references": 0,
+            "bytes": 27207908
+          },
+          "views": [
+            {
+              "geometries": 38,
+              "textures": 4
+            },
+            {
+              "geometries": 0,
+              "textures": 1
+            }
+          ]
+        },
+        {
+          "cycle": 1,
+          "pool": {
+            "entries": 1,
+            "references": 0,
+            "bytes": 21588316
+          },
+          "views": [
+            {
+              "geometries": 27,
+              "textures": 4
+            },
+            {
+              "geometries": 0,
+              "textures": 1
+            }
+          ]
+        },
+        {
+          "cycle": 2,
+          "pool": {
+            "entries": 1,
+            "references": 0,
+            "bytes": 1694988
+          },
+          "views": [
+            {
+              "geometries": 6,
+              "textures": 7
+            },
+            {
+              "geometries": 0,
+              "textures": 1
+            }
+          ]
+        },
+        {
+          "cycle": 3,
+          "pool": {
+            "entries": 1,
+            "references": 0,
+            "bytes": 476992
+          },
+          "views": [
+            {
+              "geometries": 19,
+              "textures": 2
+            },
+            {
+              "geometries": 0,
+              "textures": 1
+            }
+          ]
+        },
+        {
+          "cycle": 4,
+          "pool": {
+            "entries": 1,
+            "references": 0,
+            "bytes": 27207908
+          },
+          "views": [
+            {
+              "geometries": 38,
+              "textures": 4
+            },
+            {
+              "geometries": 0,
+              "textures": 1
+            }
+          ]
+        },
+        {
+          "cycle": 5,
+          "pool": {
+            "entries": 1,
+            "references": 0,
+            "bytes": 21588316
+          },
+          "views": [
+            {
+              "geometries": 27,
+              "textures": 4
+            },
+            {
+              "geometries": 0,
+              "textures": 1
+            }
+          ]
+        },
+        {
+          "cycle": 6,
+          "pool": {
+            "entries": 1,
+            "references": 0,
+            "bytes": 1694988
+          },
+          "views": [
+            {
+              "geometries": 6,
+              "textures": 7
+            },
+            {
+              "geometries": 0,
+              "textures": 1
+            }
+          ]
+        },
+        {
+          "cycle": 7,
+          "pool": {
+            "entries": 1,
+            "references": 0,
+            "bytes": 476992
+          },
+          "views": [
+            {
+              "geometries": 19,
+              "textures": 2
+            },
+            {
+              "geometries": 0,
+              "textures": 1
+            }
+          ]
+        },
+        {
+          "cycle": 8,
+          "pool": {
+            "entries": 1,
+            "references": 0,
+            "bytes": 27207908
+          },
+          "views": [
+            {
+              "geometries": 38,
+              "textures": 4
+            },
+            {
+              "geometries": 0,
+              "textures": 1
+            }
+          ]
+        },
+        {
+          "cycle": 9,
+          "pool": {
+            "entries": 1,
+            "references": 0,
+            "bytes": 21588316
+          },
+          "views": [
+            {
+              "geometries": 27,
+              "textures": 4
+            },
+            {
+              "geometries": 0,
+              "textures": 1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "requests": [
+    "http://localhost:5173/@vite/client",
+    "http://localhost:5173/src/dev/spacecraft-entry.ts?t=1797600906256",
+    "http://localhost:5173/node_modules/vite/dist/client/env.mjs",
+    "http://localhost:5173/src/dev/spacecraft-inspector.ts?t=1797600906256",
+    "http://localhost:5173/node_modules/.vite/deps/three.js?v=55fe55c1",
+    "http://localhost:5173/node_modules/.vite/deps/three_addons_controls_OrbitControls__js.js?v=55fe55c1",
+    "http://localhost:5173/node_modules/.vite/deps/three_addons_environments_RoomEnvironment__js.js?v=55fe55c1",
+    "http://localhost:5173/src/lib/spacecraft/loader.ts?t=1797600704262",
+    "http://localhost:5173/src/dev/spacecraft-inspector.css",
+    "http://localhost:5173/src/dev/existing-observatories.ts?t=1797600704262",
+    "http://localhost:5173/node_modules/.vite/deps/chunk-IT3TP6RZ.js?v=55fe55c1",
+    "http://localhost:5173/node_modules/.vite/deps/chunk-PZ5AY32C.js?v=55fe55c1",
+    "http://localhost:5173/node_modules/.vite/deps/three_addons_loaders_GLTFLoader__js.js?v=55fe55c1",
+    "http://localhost:5173/src/lib/spacecraft/lod.ts",
+    "http://localhost:5173/node_modules/.vite/deps/chunk-KF3ZM4MI.js?v=55fe55c1",
+    "http://localhost:5173/node_modules/.vite/deps/three_addons_loaders_DRACOLoader__js.js?v=55fe55c1",
+    "http://localhost:5173/src/lib/satellite-model.ts",
+    "http://localhost:5173/node_modules/.vite/deps/three_addons_utils_BufferGeometryUtils__js.js?v=55fe55c1",
+    "http://localhost:5173/src/lib/iss-mesh.ts",
+    "http://localhost:5173/src/lib/hubble-mesh.ts",
+    "http://localhost:5173/src/lib/iss-materials.ts",
+    "http://localhost:5173/models/spacecraft/jwst/manifest.json",
+    "http://localhost:5173/models/spacecraft/roman/manifest.json",
+    "http://localhost:5173/models/spacecraft/hubble/manifest.json",
+    "http://localhost:5173/models/spacecraft/iss/manifest.json",
+    "http://localhost:5173/models/iss.glb",
+    "http://localhost:5173/models/draco/draco_decoder.js",
+    "http://localhost:5173/models/spacecraft/jwst/jwst-lod0.glb",
+    "http://localhost:5173/models/spacecraft/roman/roman-lod0.glb",
+    "http://localhost:5173/models/hubble.glb",
+    "http://localhost:5173/models/draco/draco_decoder.js",
+    "http://localhost:5173/models/iss.glb",
+    "http://localhost:5173/models/draco/draco_decoder.js",
+    "http://localhost:5173/models/spacecraft/jwst/jwst-lod0.glb",
+    "http://localhost:5173/models/spacecraft/roman/roman-lod0.glb",
+    "http://localhost:5173/models/hubble.glb",
+    "http://localhost:5173/models/draco/draco_decoder.js",
+    "http://localhost:5173/models/iss.glb",
+    "http://localhost:5173/models/draco/draco_decoder.js",
+    "http://localhost:5173/models/spacecraft/jwst/jwst-lod0.glb",
+    "http://localhost:5173/models/spacecraft/roman/roman-lod0.glb"
+  ],
+  "textureMemoryEstimateFormat": "RGBA8 including mipmaps, excluding preview environment/shadows; see per-view textureBytesEstimate"
+}

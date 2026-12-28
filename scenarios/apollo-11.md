@@ -1,6 +1,6 @@
 # Apollo 11 · From Earth to the Moon
 
-This is a built-in guided mission, available without the companion. Select it and choose **Start mission**, then **Play mission**. The structured scenario document is `src/data/apollo-11.json`. It describes 16 timed chapters, their historical mission elapsed start/end times, viewing durations, original captions and suggested cameras. The initial presentation lasts 14 minutes 15 seconds at 1×.
+This is a built-in guided mission, available without an agent. Open **Guide → Discover → Apollo 11**, choose **Run experiment**, then **Open setup in model** and **Play mission**. The structured scenario document is `src/data/apollo-11.json`. It describes 16 timed chapters, their historical mission elapsed start/end times, viewing durations, original captions and suggested cameras. The initial presentation lasts 14 minutes 15 seconds at 1×.
 
 Click a chapter to jump there paused. Drag to inspect and scroll to zoom. Pause freezes spacecraft motion and mission time. The chapter progress display replaces the ordinary time scrubber; presentation speed changes how fast the story plays. Stop mission restores the complete previous simulation state, paused. The previous views, camera poses, range and speed remain available throughout the mission and are retained in saves.
 

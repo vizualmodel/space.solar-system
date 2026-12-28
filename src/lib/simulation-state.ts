@@ -7,6 +7,7 @@ export {splitLayout,removeLayout,type Layout} from './layout';
 export const MIN_TIME=Date.parse('1990-01-01T00:00:00Z'),MAX_TIME=Date.parse('2031-01-01T00:00:00Z');
 // Optional for existing version-1 sessions; an absent switch enables scenery in surface views.
 export interface ViewConfig { localLandscape?:boolean; }
+export interface ViewConfig {observatoryVisibility?:Partial<Record<import('./catalog').DeepSpaceId,boolean>>;}
 export interface ViewConfig { populationGroups?:import('./population').PopulationGroup[]; populationSelection?:number|null; }
 export interface SimulationState {mission?:MissionState;}
 export interface ViewConfig {id:string;focus:string;follow:boolean;orbits:boolean;labels:boolean;stars:boolean;constellations:boolean;moonUmbra:boolean;moonPenumbra:boolean;size:number;moonScale:number;visible:string[];camera:Vec3;target:Vec3;cameraMode?:'orbit'|'alignment'|'surface';manualCamera?:{up:Vec3;fov:number;mountDirection?:Vec3};observer?:{latitude:number;longitude:number;altitude:number};satellites?:string[];satelliteSize?:number;satelliteFocus?:SatelliteId|null;satelliteSizes?:Partial<Record<SatelliteId,number>>;}
@@ -30,6 +31,8 @@ export function validateSimulationState(input:unknown):SimulationState {
  }
  const ids=new Set<string>();
  for(const v of s.views){
+  const flags=v.observatoryVisibility;
+  if(flags!==undefined&&(!flags||typeof flags!=='object'||Array.isArray(flags)||Object.entries(flags).some(([id,value])=>!['jwst','roman'].includes(id)||typeof value!=='boolean')))throw new Error('Invalid observatory visibility.');
   if(v.populationGroups!==undefined&&(!Array.isArray(v.populationGroups)||v.populationGroups.some(g=>!['geo','leo','starlink','navigation','gps'].includes(g))))throw new Error('Invalid satellite population groups.');
   if(v.populationSelection!==undefined&&v.populationSelection!==null&&(!Number.isInteger(v.populationSelection)||v.populationSelection<=0||v.populationSelection>999999999))throw new Error('Invalid population satellite.');
   if(v.localLandscape!==undefined&&typeof v.localLandscape!=='boolean')throw new Error('Invalid local landscape setting.');
@@ -47,7 +50,7 @@ export function validateSimulationState(input:unknown):SimulationState {
  for(const v of s.views){if(v&&v.moonUmbra===undefined)v.moonUmbra=false;if(v&&typeof v.moonUmbra!=='boolean')throw new Error('Invalid Moon umbra setting.');}
  const satelliteId=(id:unknown)=>satellites.some(b=>b.id===id),magnification=(value:unknown)=>finite(value)&&value>=1&&value<=100000;
  for(const v of s.views){if(v.satellites!==undefined&&(!Array.isArray(v.satellites)||v.satellites.some(id=>!satelliteId(id))))throw new Error('Invalid satellite selection.');if(v.satelliteSize!==undefined&&!magnification(v.satelliteSize))throw new Error('Invalid satellite magnification.');if(v.satelliteFocus!==undefined&&v.satelliteFocus!==null&&!satelliteId(v.satelliteFocus))throw new Error('Invalid satellite focus.');if(v.satelliteSizes!==undefined&&(!v.satelliteSizes||typeof v.satelliteSizes!=='object'||Array.isArray(v.satelliteSizes)||Object.entries(v.satelliteSizes).some(([id,value])=>!satelliteId(id)||!magnification(value))))throw new Error('Invalid satellite magnifications.');}
- for(const v of s.views){if(!v||typeof v.id!=='string'||v.id.length>100||ids.has(v.id)||!Object.hasOwn(byId,v.focus)||!vector(v.camera)||Math.hypot(...v.camera)<(v.satelliteFocus?1e-12:1e-8)||!vector(v.target)||!finite(v.size)||v.size<1||v.size>200||!finite(v.moonScale)||v.moonScale<1||v.moonScale>100||![v.follow,v.orbits,v.labels,v.stars].every(x=>typeof x==='boolean')||!Array.isArray(v.visible)||v.visible.some(id=>!Object.hasOwn(byId,id)))throw new Error('Invalid view configuration.');ids.add(v.id);}
+ for(const v of s.views){if(!v||typeof v.id!=='string'||v.id.length>100||ids.has(v.id)||!Object.hasOwn(byId,v.focus)||!vector(v.camera)||Math.hypot(...v.camera)<(v.satelliteFocus||byId[v.focus]?.kind==='observatory'?1e-12:1e-8)||!vector(v.target)||!finite(v.size)||v.size<1||v.size>200||!finite(v.moonScale)||v.moonScale<1||v.moonScale>100||![v.follow,v.orbits,v.labels,v.stars].every(x=>typeof x==='boolean')||!Array.isArray(v.visible)||v.visible.some(id=>!Object.hasOwn(byId,id)))throw new Error('Invalid view configuration.');ids.add(v.id);}
  const leaves:string[]=[];
  function walk(n:Layout,depth=0){if(!n||depth>6)throw new Error('Invalid layout.');if(n.kind==='view'){leaves.push(n.id);return;}if(n.kind!=='split'||!['row','column'].includes(n.direction)||!Array.isArray(n.children)||n.children.length!==2)throw new Error('Invalid layout.');n.children.forEach(c=>walk(c,depth+1));}
  walk(s.layout);if(leaves.length!==ids.size||new Set(leaves).size!==ids.size||leaves.some(id=>!ids.has(id))||!ids.has(s.active))throw new Error('Layout does not match views.');

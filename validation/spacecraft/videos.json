@@ -1,0 +1,19 @@
+[
+  {
+    "craft": "jwst",
+    "file": "C:/dev/spacecraft-authoring/browser-video/jwst-slow-zoom-seekable.webm",
+    "bytes": 4424225,
+    "sha256": "8513a12cbd479fccb3280c2e4c02e17335663388a251cf29ba2e98eaebe935d7",
+    "durationSeconds": 23.95,
+    "review": "Five locally extracted Blender frames inspected from close optics through lower LODs; continuous flicker assessment remains an owner review task."
+  },
+  {
+    "craft": "roman",
+    "file": "C:/dev/spacecraft-authoring/browser-video/roman-slow-zoom-seekable.webm",
+    "bytes": 3507945,
+    "sha256": "c64a44c2dfb63f1ff07bf8af8bc88ae7735b64dad372a2b0795a608c7387c6e3",
+    "durationSeconds": 23.916,
+    "review": "Revised local browser slow zoom; earlier sampled video frames describe revision 1.0.0. Final front, profile and aft detail browser stills inspected for this repair.",
+    "revision": "1.0.1"
+  }
+]

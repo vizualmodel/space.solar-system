@@ -21,7 +21,7 @@ test('every selectable object has curated information, a bundled image and safe 
 });
 
 test('spacecraft information shows physical dimensions instead of the renderer bounding radius',()=>{
- for(const id of ['iss','hubble'])assert.equal(objectDetails(id).facts.some(([label])=>label==='Mean radius'),false);
+ for(const id of ['iss','hubble','jwst','roman'])assert.equal(objectDetails(id).facts.some(([label])=>label==='Mean radius'),false);
  assert.ok(objectDetails('iss').facts.some(([label,value])=>label==='Overall span'&&value.includes('109')));
  assert.ok(objectDetails('hubble').facts.some(([label,value])=>label==='Primary mirror'&&value==='2.4 m'));
  assert.ok(objectDetails('earth').facts.some(([label,value])=>label==='Mean radius'&&value.includes('6,371')));

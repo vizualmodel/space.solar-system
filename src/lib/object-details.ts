@@ -6,7 +6,7 @@ export function objectDetails(id:string){
  const body=byId[id],info=objectInfo[id],image=images[id as keyof typeof images];
  if(!body||!info||!image)throw new Error(`No information available for ${id}.`);
  const facts:[string,string][]=[];
- if(body.kind!=='satellite')facts.push(['Mean radius',`≈ ${body.radius.toLocaleString('en-GB',{maximumFractionDigits:1})} km`]);
+ if(!body.kind)facts.push(['Mean radius',`≈ ${body.radius.toLocaleString('en-GB',{maximumFractionDigits:1})} km`]);
  if(body.parent)facts.push(['Orbits',byId[body.parent].name]);
  if(info.period)facts.push(['Orbital period',info.period]);
  facts.push(...(info.facts??[]));

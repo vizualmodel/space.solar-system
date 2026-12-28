@@ -136,5 +136,17 @@
     "source": "https://science.nasa.gov/mission/hubble/observatory/design/",
     "original": "https://science.nasa.gov/wp-content/uploads/2023/04/28045752710_6a9cca2c72_k-jpg.webp",
     "credit": "Image via NASA · full credits at source"
+  },
+  "jwst": {
+    "src": "/images/objects/jwst.png",
+    "source": "https://science.nasa.gov/mission/webb/",
+    "original": "https://science.nasa.gov/wp-content/uploads/2024/05/jwst_artist_concept_0.png",
+    "credit": "Artist concept via NASA · full credits at source"
+  },
+  "roman": {
+    "src": "/images/objects/roman.png",
+    "source": "https://science.nasa.gov/mission/roman-space-telescope/",
+    "original": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/spacecraft-illustrations/Roman_BeautyPass2026-med.png?w=1024&h=576&fit=clip",
+    "credit": "Artist concept via NASA · full credits at source"
   }
 }

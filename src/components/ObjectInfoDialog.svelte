@@ -5,6 +5,7 @@
  import {simulationState} from '../lib/store';
  import {satelliteAccuracy,satelliteSnapshots} from '../lib/satellites';
  import type {SatelliteId} from '../lib/catalog';
+ import {deepSpaceAvailable,isDeepSpaceId} from '../lib/spacecraft/positions';
  let {objectId,onclose}:{objectId:string;onclose:()=>void}=$props();
  let dialog:HTMLDialogElement;
  const info=$derived(objectDetails(objectId));
@@ -34,6 +35,11 @@
    <section class="simulation-note" aria-label="In this simulation"><h3>In this simulation</h3>
     <p>Snapshot: {new Date(snapshot.epoch).toISOString().slice(0,10)} · NORAD {snapshot.norad}.</p>
     <p>{satelliteAccuracy($simulationState.time,objectId as SatelliteId)==='snapshot'?'The selected date is within the bundled SGP4 snapshot window (±3 days). Positions remain approximate.':satelliteAccuracy($simulationState.time,objectId as SatelliteId)==='unavailable'?'This spacecraft is not yet in orbit at the selected date.':'The selected date uses an illustrative orbit; historical position, altitude and manoeuvres are not reconstructed.'} Attitude and historical spacecraft configuration are illustrative.</p>
+   </section>
+  {:else if isDeepSpaceId(objectId)}
+   <section class="simulation-note" aria-label="In this simulation"><h3>In this simulation</h3>
+    <p>{deepSpaceAvailable(objectId,$simulationState.time)?'The selected date uses an illustrative outward transfer or halo path near Sun–Earth L2, about 1.5 million km beyond Earth. It is not a reconstructed flight path.':'This spacecraft has not launched at the selected date and is hidden from the solar-system scene.'}</p>
+    <p>The deployed model is illustrative. Its optics face away from the Sun and its shield faces sunward; historical pointing and deployment are not reconstructed.</p>
    </section>
   {/if}
   <nav aria-label="Learn more"><a href={info.wikipediaUrl} target="_blank" rel="noreferrer">Read on Wikipedia <ArrowUpRight size={15}/></a><a href={info.source} target="_blank" rel="noreferrer">NASA reference <ArrowUpRight size={15}/></a></nav>

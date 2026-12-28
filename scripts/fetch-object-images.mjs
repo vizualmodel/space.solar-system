@@ -1,9 +1,12 @@
 import {mkdir,writeFile,readFile} from 'node:fs/promises';
 // Curated NASA landing pages; their preview images are bundled for offline dialogs.
 const content=await readFile('src/data/object-info.ts','utf8');
-const entries=[...content.matchAll(/^ (\w+):\{.*?source:'([^']+)'/gm)].map(m=>[m[1],m[2]]);
+const requested=process.argv.slice(2);
+const allEntries=[...content.matchAll(/^ (\w+):\{.*?source:'([^']+)'/gm)].map(m=>[m[1],m[2]]);
+for(const id of requested)if(!allEntries.some(([key])=>key===id))throw Error(`Unknown object: ${id}`);
+const entries=allEntries.filter(([id])=>!requested.length||requested.includes(id));
 await mkdir('public/images/objects',{recursive:true});
-const metadata={};
+const metadata=requested.length?JSON.parse(await readFile('src/data/object-images.json','utf8')):{};
 for(const [id,page] of entries){
  const response=await fetch(page);if(!response.ok)throw new Error(`${id}: page ${response.status}`);
  const html=await response.text();
@@ -14,7 +17,7 @@ for(const [id,page] of entries){
  const image=await fetch(url);if(!image.ok)throw new Error(`${id}: image ${image.status}`);
  const type=image.headers.get('content-type')??'',ext=type.includes('png')?'png':type.includes('webp')?'webp':'jpg';
  const bytes=Buffer.from(await image.arrayBuffer());await writeFile(`public/images/objects/${id}.${ext}`,bytes);
- metadata[id]={src:`/images/objects/${id}.${ext}`,source:page,original:url,credit:'Image via NASA · full credits at source'};
+ metadata[id]={src:`/images/objects/${id}.${ext}`,source:page,original:url,credit:['jwst','roman'].includes(id)?'Artist concept via NASA · full credits at source':'Image via NASA · full credits at source'};
  console.log(id,bytes.length,url);
 }
 await writeFile('src/data/object-images.json',JSON.stringify(metadata,null,2)+'\n');

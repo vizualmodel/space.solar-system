@@ -1,0 +1,45 @@
+{
+  "revision": "1.1.0",
+  "purpose": "Factual educational simulation. No NASA endorsement is implied.",
+  "terms": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "licenseNote": "NASA media attribution is separate from the software license. No third-party copyrighted reference imagery is embedded. Original downloads and reference movies are retained only in the external authoring cache.",
+  "assets": [
+    {
+      "craft": "jwst",
+      "credit": "NASA/Goddard Space Flight Center",
+      "source": "https://science.nasa.gov/3d-resources/james-webb-space-telescope-a/",
+      "changes": "Rebuilt primary optical caps, bevels, backing, separated sunshield membranes, trim flap, PBR materials, baked texture patterns, coordinate conversion and assembly LODs."
+    },
+    {
+      "craft": "roman",
+      "credit": "NASA/Christopher R. Meaney",
+      "source": "https://science.nasa.gov/3d-resources/nancy-grace-roman-space-telescope-a/",
+      "changes": "Retained selected external bus/truss regions. Rebuilt outer barrel, open aperture, baffles, primary reference, deployed aperture cover, six SASS panels, mast and HGA; PBR materials, coordinate conversion and assembly LODs."
+    },
+    {
+      "craft": "hubble",
+      "credit": "DigitalSpace Corporation; distributed by NASA",
+      "source": "https://science.nasa.gov/3d-resources/hubble-space-telescope-a/",
+      "changes": "Reuses the existing bundled /models/hubble.glb unchanged. Existing metre normalization and a preview-only axis rotation; no new geometry or historical pointing claim."
+    },
+    {
+      "craft": "iss",
+      "credit": "NASA/Michael D. Carbajal",
+      "source": "https://science.nasa.gov/3d-resources/international-space-station-iss-b/",
+      "changes": "Reuses existing bundled /models/iss.glb unchanged, with the production runtime normalization, seven-object authoring-debris cleanup and existing material profiles. No new geometry or assembly-history claim."
+    }
+  ],
+  "references": [
+    "https://science.nasa.gov/mission/webb/fact-sheet/",
+    "https://science.nasa.gov/mission/webb/webbs-sunshield/",
+    "https://svs.gsfc.nasa.gov/13546/",
+    "https://svs.gsfc.nasa.gov/14971/",
+    "https://svs.gsfc.nasa.gov/14970/",
+    "https://svs.gsfc.nasa.gov/20416/",
+    "https://science.nasa.gov/svs/drone-footage-of-the-nancy-grace-roman-space-telescope-fully-deployed/"
+  ],
+  "excludedCandidates": [
+    "Webb B: compressed and flattened older concept, no assembly advantage over A.",
+    "Roman B: WFIRST/Hubble-derived configuration, obsolete long dish booms and older cover/panel layout; not redistributed."
+  ]
+}

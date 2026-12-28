@@ -4,6 +4,7 @@ import { get } from 'svelte/store';
 import { defaultSimulationState } from '../src/lib/simulation-state';
 import { z } from 'zod';
 import { controlSchemas, parseControl } from '../model-service/control-schema';
+import {recordingTools} from '@vizualmodel/vizuallab-shell/recording-tools';
 Object.defineProperty(globalThis,'localStorage',{configurable:true,value:{getItem:()=>null,setItem:()=>{}}});
 Object.defineProperty(globalThis,'location',{configurable:true,value:{search:''}});
 const {simulationState}=await import('../src/lib/store');
@@ -33,7 +34,7 @@ test('ISS close-up tool prepares an acknowledged true-size tracking view at real
  assert.equal(result.views[0].follow,true);assert.ok(Math.hypot(...result.views[0].camera)<1e-8);
 });
 test('compact tools expose strict nested schemas and atomic settings',()=>{
- assert.equal(tools.length+4,15);
+ assert.equal(tools.length+4,20);
  simulationState.set({...defaultSimulationState('earth'),playing:true});const before=get(simulationState);
  assert.throws(()=>call('scene',{settings:{size:0,stars:false}}));
  assert.throws(()=>call('scene',{settings:{unknown:true}}));
@@ -47,6 +48,19 @@ test('compact tools expose strict nested schemas and atomic settings',()=>{
  const surface=get(simulationState);assert.throws(()=>call('scene',{settings:{size:50}}));assert.deepEqual(get(simulationState),surface);
  call('camera',{settings:{mode:'orbit',focus:'saturn',preset:'portrait',camera:[0,1,2],target:[0,0,0]}});
  assert.equal(get(simulationState).views[0].focus,'saturn');assert.deepEqual(get(simulationState).views[0].camera,[0,1,2]);
+});
+
+test('capture tools are discoverable through MCP with the shared strict schemas',()=>{
+ for(const declaration of recordingTools){
+  const tool=tools.find(tool=>tool.name===declaration.name);assert.ok(tool);
+  assert.equal(tool.annotations?.readOnlyHint,declaration.operation==='read');
+ }
+ const snapshot=z.object(tools.find(tool=>tool.name==='capture_snapshot')!.inputSchema).strict();
+ assert.deepEqual(snapshot.parse({targetId:'view-1',settings:{width:640,height:360}}),{targetId:'view-1',settings:{width:640,height:360}});
+ for(const inputs of [{},{targetId:'view-1',unknown:true},{targetId:'view-1',settings:{width:319}},{targetId:'view-1',settings:{unknown:true}}])assert.throws(()=>snapshot.parse(inputs));
+ const result=z.object(tools.find(tool=>tool.name==='get_capture_result')!.inputSchema).strict();
+ assert.throws(()=>result.parse({captureId:'id',part:'media',length:32769}));
+ assert.throws(()=>result.parse({captureId:'id',part:'media',offset:-1}));
 });
 test('timeline clamping, import validation and view limits preserve unrelated state',()=>{
  simulationState.set({...defaultSimulationState('earth'),playing:true});const before=get(simulationState);
